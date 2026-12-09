@@ -1,0 +1,108 @@
+:root {
+  --ink: #1d1d1f;
+  --muted: #5f6368;
+  --line: #e3e3e6;
+  --band: #f5f5f7;
+  --accent: #1f5fbf;
+  --accent-ink: #fff;
+  --wrap: 960px;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: #fff;
+  font-family: system-ui, -apple-system, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Meiryo", sans-serif;
+  font-size: 16px;
+  line-height: 1.8;
+  -webkit-text-size-adjust: 100%;
+}
+
+.wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 24px; }
+
+.top {
+  position: sticky; top: 0; z-index: 10;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: saturate(180%) blur(12px);
+  border-bottom: 1px solid var(--line);
+}
+.top-row { display: flex; align-items: center; justify-content: space-between; height: 56px; gap: 16px; }
+.brand { font-weight: 700; font-size: 18px; color: var(--ink); text-decoration: none; letter-spacing: 0.01em; }
+.nav { display: flex; gap: 20px; overflow-x: auto; white-space: nowrap; }
+.nav a { color: var(--muted); text-decoration: none; font-size: 14px; }
+.nav a:hover { color: var(--ink); }
+
+.hero {
+  padding: 96px 0 88px;
+  background:
+    radial-gradient(1200px 400px at 80% -10%, rgba(31, 95, 191, 0.10), transparent 60%),
+    radial-gradient(800px 300px at 10% 110%, rgba(214, 140, 60, 0.10), transparent 60%);
+  border-bottom: 1px solid var(--line);
+}
+.eyebrow { margin: 0 0 12px; color: var(--muted); font-size: 14px; letter-spacing: 0.04em; }
+.hero h1 { margin: 0 0 20px; font-size: clamp(34px, 6vw, 56px); line-height: 1.25; letter-spacing: 0.01em; }
+.lead { max-width: 640px; margin: 0 0 32px; font-size: 18px; color: #3a3a3c; }
+.cta { display: flex; flex-wrap: wrap; gap: 12px; }
+.note { margin: 16px 0 0; color: var(--muted); font-size: 14px; }
+
+.btn {
+  display: inline-block;
+  padding: 12px 22px;
+  border-radius: 10px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  text-decoration: none;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.btn:hover { filter: brightness(1.08); }
+.btn.ghost { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
+
+section { padding: 72px 0; }
+.band { background: var(--band); }
+h2 { margin: 0 0 24px; font-size: 28px; line-height: 1.4; }
+h3 { margin: 0 0 8px; font-size: 17px; line-height: 1.5; }
+.sub { max-width: 720px; color: #3a3a3c; margin: 0 0 24px; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+.card { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 20px 22px; }
+.card p { margin: 0; color: #3a3a3c; font-size: 15px; }
+
+.list { margin: 0; padding-left: 1.2em; }
+.list li { margin: 0 0 10px; }
+.list.tight li { margin-bottom: 6px; }
+
+.spec { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+.spec th, .spec td { text-align: left; vertical-align: top; padding: 16px 20px; border-bottom: 1px solid var(--line); }
+.spec tr:last-child th, .spec tr:last-child td { border-bottom: 0; }
+.spec th { width: 160px; font-weight: 600; white-space: nowrap; }
+
+.price-box { border: 1px solid var(--line); border-radius: 14px; padding: 28px; max-width: 560px; }
+.price { margin: 0 0 16px; font-size: 32px; font-weight: 700; }
+.price .unit { margin-left: 12px; font-size: 15px; font-weight: 400; color: var(--muted); }
+.price-box .btn { margin-top: 16px; }
+.steps-title { margin-top: 40px; }
+.steps { margin: 0; padding-left: 1.4em; }
+.steps li { margin: 0 0 8px; }
+
+details { border-bottom: 1px solid var(--line); padding: 14px 0; }
+summary { cursor: pointer; font-weight: 600; }
+details p { margin: 10px 0 0; color: #3a3a3c; }
+
+.foot { padding: 32px 0 48px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+.foot p { margin: 0 0 6px; }
+
+/* 公開の前に埋める欄。残っていると check.sh が止める */
+.todo { background: #fff3b0; color: #6b4e00; padding: 0 4px; border-radius: 4px; }
+
+@media (max-width: 640px) {
+  .nav { display: none; }
+  .hero { padding: 64px 0 56px; }
+  section { padding: 56px 0; }
+  .spec th { width: auto; display: block; padding-bottom: 0; border-bottom: 0; }
+  .spec td { display: block; padding-top: 4px; }
+}
