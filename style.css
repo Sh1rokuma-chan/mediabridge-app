@@ -67,6 +67,14 @@ section { padding: 72px 0; }
 h2 { margin: 0 0 24px; font-size: 28px; line-height: 1.4; }
 h3 { margin: 0 0 8px; font-size: 17px; line-height: 1.5; }
 .sub { max-width: 720px; color: #3a3a3c; margin: 0 0 24px; }
+.sub.after { margin: 24px 0 0; }
+a { color: var(--accent); }
+
+.shot { margin: 48px 0 0; }
+.shot.first { margin: 0 0 32px; }
+.shot img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); box-shadow: 0 12px 40px rgba(0, 0, 0, 0.12); }
+.shot figcaption { margin-top: 10px; color: var(--muted); font-size: 13px; }
+.mail { font-size: 18px; font-weight: 600; overflow-wrap: anywhere; }
 
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
 .card { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 20px 22px; }
@@ -85,7 +93,7 @@ h3 { margin: 0 0 8px; font-size: 17px; line-height: 1.5; }
 .price { margin: 0 0 16px; font-size: 32px; font-weight: 700; }
 .price .unit { margin-left: 12px; font-size: 15px; font-weight: 400; color: var(--muted); }
 .price-box .btn { margin-top: 16px; }
-.steps-title { margin-top: 40px; }
+.steps-title { margin-top: 40px; margin-bottom: 12px; }
 .steps { margin: 0; padding-left: 1.4em; }
 .steps li { margin: 0 0 8px; }
 

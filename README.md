@@ -9,3 +9,7 @@ GitHub Pages で公開する静的なページです（ビルドなし）。
 | `check.sh` | 公開の前に、埋めていない欄が残っていないかを確かめる |
 
 新しい版を配ったら、`version.json` の番号を上げます。
+
+## 画面の絵
+
+`assets/screen-library.webp` と `assets/screen-develop.webp` は、アプリを実際に動かして撮った画面です。写っている写真は、StockSnap で CC0（権利を放棄した写真）として配られている見本で、人物は入れていません。
