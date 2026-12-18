@@ -1,12 +1,18 @@
 #!/bin/sh
-# 公開の前に、埋めていない欄（【…】と仮の購入リンク）が残っていないかを確かめる
+# 公開の前に、日本語と英語のページを確かめる。
+# 埋めていない欄（【…】と仮の購入リンク）が残っていたら止める。
 cd "$(dirname "$0")"
-if grep -n '【\|#buy-link-todo' index.html; then
+PAGES="index.html en/index.html"
+if grep -n '【\|#buy-link-todo' $PAGES; then
   echo "埋めていない欄があります" >&2
   exit 1
 fi
-# 入れ方の txt が「商品のページに書いてある問い合わせ先」を指すので、この言葉とアドレスを確かめる
+# 入れ方の txt が「商品のページに書いてある問い合わせ先」を指すので、この言葉を確かめる
 grep -q '問い合わせ先' index.html || { echo "「問い合わせ先」がありません" >&2; exit 1; }
-[ "$(grep -c 'mailto:' index.html)" = 1 ] || { echo "アドレスを書く所は 1 か所にします" >&2; exit 1; }
+# アドレスは各ページで 1 か所だけに書き、2 つのページで同じにする
+for p in $PAGES; do
+  [ "$(grep -c 'mailto:' "$p")" = 1 ] || { echo "$p: アドレスを書く所は 1 か所にします" >&2; exit 1; }
+done
+[ "$(grep -ho 'mailto:[^"]*' $PAGES | sort -u | wc -l)" = 1 ] || { echo "日本語と英語のページでアドレスが違います" >&2; exit 1; }
 python3 -c 'import json,sys; d=json.load(open("version.json")); assert set(d["latest"])>={"windows","mac"}' || exit 1
 echo ok
