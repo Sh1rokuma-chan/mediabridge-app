@@ -12,4 +12,4 @@ GitHub Pages で公開する静的なページです（ビルドなし）。
 
 ## 画面の絵
 
-`assets/screen-library.webp` と `assets/screen-develop.webp` は、アプリを実際に動かして撮った画面です。写っている写真は、StockSnap で CC0（権利を放棄した写真）として配られている見本で、人物は入れていません。
+`assets/screen-library.webp` と `assets/screen-develop.webp`（日本語の画面）、同じ名前に `-en` を付けた 2 枚（英語の画面）は、アプリを実際に動かして撮った画面です。写っている写真は、StockSnap で CC0（権利を放棄した写真）として配られている見本で、人物は入れていません。
