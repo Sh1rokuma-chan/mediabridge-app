@@ -146,8 +146,10 @@ details:first-of-type { border-top: 1px solid var(--line); }
 summary { cursor: pointer; padding: 18px 0; font-weight: 700; font-size: 16px; }
 details p { padding: 0 0 22px; color: #d6d2cb; font-size: 15.5px; max-width: 46em; }
 
-.foot { padding: 40px 0 64px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12.5px; }
+.foot { padding: 40px 0 0; border-top: 1px solid var(--line); color: var(--muted); font-size: 12.5px; }
 .foot p + p { margin-top: 6px; }
+/* 大きい文字は、ページの端で切れて見えるように、一番下へ隙間なく置く */
+.foot-mark { display: block; width: 100%; height: auto; margin-top: clamp(56px, 7vw, 96px); }
 
 /* 公開の前に埋める欄。残っていると check.sh が止める */
 .todo { background: #5a4a00; color: #ffe9a6; padding: 0 4px; border-radius: 2px; }
