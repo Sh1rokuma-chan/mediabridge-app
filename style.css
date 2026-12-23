@@ -64,6 +64,7 @@ img { max-width: 100%; height: auto; display: block; }
 
 h1, h2, h3 { margin: 0; font-weight: 700; text-wrap: balance; word-break: auto-phrase; }
 p { margin: 0; }
+p, td, li { text-wrap: pretty; }
 
 /* 最初の画面: 左に説明、右に条件。その下に画面を幅いっぱいに置く */
 .hero { padding: 88px 0 0; }
@@ -108,6 +109,10 @@ html[lang="en"] .sec-head h2 { font-stretch: 105%; letter-spacing: -0.01em; }
 .spec td { color: #d6d2cb; font-size: 15.5px; }
 .sub-title { margin: 72px 0 20px; font-size: 19px; }
 .spec + .screen, .screen + .spec { margin-top: 56px; }
+/* 3 列の表。スマホの幅では 1 行ずつ縦に並べ、列の名前を文の前に出す */
+.sent td { width: 33.333%; padding-right: var(--gutter); }
+.sent td:last-child { padding-right: 0; }
+.sent thead th { padding: 12px 0; color: var(--muted); font-size: 13px; font-weight: 400; }
 
 /* 価格 */
 .price-grid { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); column-gap: var(--gutter); align-items: start; }
@@ -147,6 +152,10 @@ details p { padding: 0 0 22px; color: #d6d2cb; font-size: 15.5px; max-width: 46e
   .spec th, .spec td { display: block; width: auto; }
   .spec th { padding-bottom: 0; border-bottom: 0; }
   .spec td { padding-top: 6px; }
+  .sent thead { display: none; }
+  .sent td { width: auto; padding-right: 0; }
+  .sent td:not(:last-child) { padding-bottom: 0; border-bottom: 0; }
+  .sent td::before { content: attr(data-label); display: block; color: var(--muted); font-size: 13px; }
   .price { font-size: 56px; }
 }
 

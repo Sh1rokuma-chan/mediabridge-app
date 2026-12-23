@@ -39,7 +39,7 @@
       </div>
       <div>
         <dl class="facts">
-          <div><dt>Runs on</dt><dd>Windows 10 and 11 (64-bit)<br>macOS 26 or later (Apple silicon)</dd></div>
+          <div><dt>Runs on</dt><dd>Windows 11 (64-bit)<br>macOS 26 or later (Apple silicon)</dd></div>
           <div><dt>Price</dt><dd>US$200 (one-time purchase)</dd></div>
           <div><dt>License</dt><dd>One key can be registered on up to 2 computers. You can also use it on one Windows PC and one Mac.</dd></div>
           <div><dt>Language</dt><dd>Japanese and English</dd></div>
@@ -66,8 +66,9 @@
     <div class="sec-body">
       <div class="feature">
         <div class="text">
-          <h3>The photo list scrolls smoothly, even in a large library.</h3>
-          <p>You can jump to the year or month you want by date. You can add stars, flags and color labels with a single key.</p>
+          <h3>Browse your photos by year and month.</h3>
+          <p>Use the date scale at the right edge to jump to the time you want (when the list is sorted by capture date).</p>
+          <p>Press 0 to 5 for stars and P, X or U for flags. Color labels use Ctrl (⌘ on a Mac) with 6 to 9.</p>
         </div>
         <figure class="screen">
           <picture>
@@ -79,8 +80,8 @@
       <div class="feature">
         <div class="text">
           <h3>Narrow down by keyword or by capture details.</h3>
-          <p>Find photos by file name or keyword, and also by what is in them.</p>
-          <p>When you name a face, MediaBridge suggests similar faces. Choose Yes to add them to that person. Names are never added on their own.</p>
+          <p>Narrow photos down by file name, keyword or capture details. After a one-time analysis, you can also search in words for what is in the photos. This search is less accurate in English than in Japanese.</p>
+          <p>When you name a face, MediaBridge suggests similar faces. Choose Yes to add them to that person. Names imported from Google Photos are added automatically only to photos with one tagged person and one detected face.</p>
         </div>
         <figure class="screen">
           <picture>
@@ -91,8 +92,9 @@
       </div>
       <div class="feature">
         <div class="text">
-          <h3>Fix capture times, file names and keywords in one go.</h3>
-          <p>Fix shifted capture dates and time zones, file names, and keyword spellings in one go. Before anything runs, you can check a list of what will change.</p>
+          <h3>Fix capture times, file names or keywords for many photos at once.</h3>
+          <p>You can correct the capture time and time zone, or the file names, of the selected photos in one go. Keywords spelled in different ways can be merged into one.</p>
+          <p>Before anything runs, you can check the new times and file names, and the number of photos a keyword change affects. The changes are written to the photo files, and there is no undo afterwards.</p>
         </div>
         <figure class="screen">
           <picture>
@@ -104,13 +106,13 @@
     </div>
     <h3 class="sub-title">More features</h3>
     <table class="spec">
-        <tr><th>Backup</th><td>MediaBridge automatically backs up records that can't be rebuilt from the photos, such as people's names and albums.</td></tr>
-        <tr><th>Copy and move between folders</th><td>Copy or move photos between 2 folders shown side by side. There is no delete button on this screen.</td></tr>
-        <tr><th>Moved folders</th><td>If you move a folder in another app, its photos don't silently disappear from the list. Photos that can't be found are marked. Choose the new location, and they come back with their stars and keywords.</td></tr>
-        <tr><th>Lightroom Classic and Google Photos</th><td>MediaBridge can read keywords and ratings from a Lightroom Classic catalog and show them. It never writes to the catalog. Develop settings made in Lightroom are not carried over. You can also bring in photos exported from Google Photos.</td></tr>
-        <tr><th>Maps and trip albums</th><td>MediaBridge shows your photos on a map where they were taken. It groups the days you spent away from home, so you can find trip album ideas across all your years. You can also load your phone's location history and show it on the map.</td></tr>
-        <tr><th>Viewing from your phone</th><td>View your library from your phone's browser when you are out. The phone can only view, not change anything. This needs to be set up first.</td></tr>
-        <tr><th>AI tools</th><td>Connect an AI tool such as Claude Desktop, and you can ask in plain words to find photos or to add keywords and ratings.</td></tr>
+        <tr><th>Backup</th><td>Each time it starts, MediaBridge backs up data that can't be rebuilt from the photos, such as people, face names, albums and saved places (the latest 8 backups are kept). You can also keep copies on an external drive or NAS. The photos themselves are not backed up automatically.</td></tr>
+        <tr><th>Copy and move between folders</th><td>Copy or move photos between 2 folders shown side by side. Files with the same name are not overwritten; the new file gets a number. When you move photos, the copy is checked first, then the originals go to the Trash. Send All Differences replaces older files of the same name at the destination.</td></tr>
+        <tr><th>Moved folders</th><td>If you move a folder in another app, photos that can't be found are marked. Choose the new location, and they come back with their stars and keywords.</td></tr>
+        <tr><th>Lightroom Classic and Google Photos</th><td>MediaBridge can read keywords, ratings, flags, color labels and collections from a Lightroom Classic catalog and show them. It never writes to the catalog. Develop settings made in Lightroom are not carried over.<br>Photos exported with Google Takeout appear under Google Photos. You can't add keywords to these photos.</td></tr>
+        <tr><th>Maps and trip albums</th><td>Photos with location data are shown on a map. MediaBridge finds photos taken over 2 or more days in a row away from home and suggests them as trip albums. You can also load a Google Maps Timeline export (.json) and show it on the map.</td></tr>
+        <tr><th>Viewing from your phone</th><td>View your library from your phone's browser when you are out. The phone can only view, not change anything. You need to set up a separate app, Tailscale, on both the computer and the phone. While viewing, keep the computer on and MediaBridge open. The phone pages are in Japanese only.</td></tr>
+        <tr><th>AI tools</th><td>Connect an AI tool such as Claude Desktop, and you can ask in plain words to find photos or to add keywords and ratings. It can't delete photos. It works only while MediaBridge is open. Photos and information the AI tool reads are sent to that AI service.</td></tr>
     </table>
   </div>
 </section>
@@ -119,7 +121,7 @@
   <div class="wrap">
     <div class="sec-head">
       <h2>Develop</h2>
-      <p>Choose photos and press Develop, and the Develop screen (LumenRoom) opens in its own window. Developing never changes the original RAW file.</p>
+      <p>Choose photos and press Develop, and the Develop screen opens in its own window. Develop adjustments never change the original RAW file. Supported formats are listed <a href="#formats">below</a>.</p>
     </div>
     <div class="sec-body">
       <figure class="screen">
@@ -142,13 +144,24 @@
       <table class="spec">
         <tr><th>Light and color</th><td>Adjust white balance, tone from Exposure to Blacks, hue, saturation and luminance for 8 colors, color grading, and black and white.</td></tr>
         <tr><th>Tone curve</th><td>Click the curve to add points, or drag on the photo to move the point for that brightness.</td></tr>
-        <tr><th>Crop and straighten</th><td>Straighten automatically using lines in the photo. You can set the angle in steps of 0.01°.</td></tr>
+        <tr><th>Crop and straighten</th><td>Straighten automatically using lines in the photo. Some photos can't be straightened automatically. You can set the angle in steps of 0.01°.</td></tr>
+        <tr><th>Lens and perspective</th><td>Correct lens distortion, color fringing and vignetting, and fix perspective with guide lines.</td></tr>
+        <tr><th>Sharpening and noise</th><td>Adjust sharpening, luminance noise and color noise.</td></tr>
         <tr><th>Scopes</th><td>Show a histogram, waveform, RGB parade or vectorscope. You can change the height of the scope.</td></tr>
         <tr><th>Presets and history</th><td>Use presets, snapshots and history. You can also clear the history from any step.</td></tr>
-        <tr><th>Glow</th><td>Add a film-like glow around bright areas.</td></tr>
-        <tr><th>Export</th><td>Export many photos at once. You can stop partway and redo only the photos that failed.</td></tr>
-        <tr><th>AI noise reduction</th><td>Included only in the Windows GPU edition (needs an NVIDIA graphics card).</td></tr>
+        <tr><th>Glow</th><td>Add a film-like glow around bright areas. Available for RAW photos.</td></tr>
+        <tr><th>Export</th><td>Export up to 100 photos at a time as JPEG, PNG (8-bit) or TIFF (16-bit). You can stop partway and redo only the photos that failed.</td></tr>
+        <tr><th>AI noise reduction</th><td>Included only in the Windows GPU edition. If the graphics card can't be used, it runs on the CPU and takes several minutes per photo.</td></tr>
+        <tr><th>Not included</th><td>There are no masks or other local adjustments, and no spot removal.</td></tr>
       </table>
+      <h3 id="formats" class="sub-title">Supported photo formats</h3>
+      <table class="spec">
+        <tr><th>Shown in the library</th><td>RAW: DNG, ARW, NEF, NRW, CR2, CR3, RAF, RW2, ORF, PEF, SRW, X3F, 3FR, GPR<br>Images: JPEG, PNG, TIFF, HEIC, HEIF, WebP<br>Video: MP4, MOV, M4V, AVI, MKV, MTS, M2TS, BRAW, R3D (plays only in formats your operating system supports)</td></tr>
+        <tr><th>Developing checked with real photos</th><td>DNG, ARW, NEF, CR2, 3FR, JPEG</td></tr>
+        <tr><th>Can be opened in Develop</th><td>NRW, CR3, RAF, RW2, ORF, PEF, SRW (some cameras may not be supported)</td></tr>
+        <tr><th>Cannot be developed</th><td>Fujifilm RAF from X-Trans sensors, X3F, GPR, HEIC, PNG, TIFF, WebP, photos over 200 megapixels, and DNG files with some compression types</td></tr>
+      </table>
+      <p class="note">If you want to know before buying whether RAW files from your camera will open, please <a href="#contact">contact us</a>.</p>
     </div>
   </div>
 </section>
@@ -161,12 +174,25 @@
     </div>
     <div class="sec-body">
       <table class="spec">
-        <tr><th>Windows</th><td>Runs on Windows 10 or 11 (64-bit).<br>Use the “GPU edition” (about 1.3 GB) on a PC with an NVIDIA graphics card, and the “Light edition” (about 1.0 GB) on a PC without one. The GPU edition uses the NVIDIA graphics card for developing and for AI noise reduction.</td></tr>
-        <tr><th>Mac</th><td>Runs on Macs with Apple silicon (M1 or later) and macOS 26 or later (about 1.0 GB).<br>It does not run on Intel Macs or on macOS 15 or earlier.</td></tr>
-        <tr><th>Tested on</th><td><span class="todo">【英語：確かめた環境（日本語のページと同じ値）】</span></td></tr>
+        <tr><th>Windows</th><td>Runs on Windows 11 (64-bit). It can be installed on Windows 10, but we have not tested it there.<br>GPU edition: about <span class="recheck">1.4 GB</span> to download, about <span class="recheck">2.0 GB</span> installed. It uses an NVIDIA graphics card, if there is one, for developing. AI noise reduction is included only in this edition.<br>Light edition: about <span class="recheck">1.0 GB</span> to download, about <span class="recheck">1.5 GB</span> installed.</td></tr>
+        <tr><th>Mac</th><td>Runs on Macs with Apple silicon (M1 or later) and macOS 26 or later: about <span class="recheck">1.1 GB</span> to download, about <span class="recheck">1.5 GB</span> installed.<br>It does not run on Intel Macs or on macOS 15 or earlier.</td></tr>
+        <tr><th>Tested on</th><td><span class="recheck">Windows 11 Pro 26H2, AMD Ryzen 9 9950X3D, 32 GB memory, NVIDIA GeForce RTX 5080<br>macOS 27.2.1, MacBook Air (M1), 16 GB memory</span></td></tr>
         <tr><th>Language</th><td>Japanese and English. Switch in Settings &gt; Display and Speed &gt; Language. The Mac menu bar, the tray and the Develop screen change the next time they open.</td></tr>
-        <tr><th>Internet</th><td>Used to register your key, to show maps, to look up place names, and to check for new versions. After you register, the app checks from time to time that your key is still valid. It keeps working as long as it can connect at least once every 14 days. This check never sends your photos or information about them.</td></tr>
+        <tr><th>Internet</th><td>Used to register your key, to show maps, to look up place names, and to check for new versions. After you register, the app checks from time to time that your key is still valid. If it can't check for more than 14 days, the photo list and Develop won't open until it can. This check never sends your photos or information about them. The table below shows what is sent.</td></tr>
       </table>
+      <h3 class="sub-title">What is sent, and where</h3>
+      <table class="spec sent">
+        <thead><tr><th scope="col">When</th><th scope="col">Sent to</th><th scope="col">What is sent</th></tr></thead>
+        <tbody>
+        <tr><th scope="row">Registering and checking the key (up to once a day)</th><td data-label="Sent to">Polar</td><td data-label="What is sent">Your license key, an identifier for the computer (stored so the original number can't be recovered), the type of operating system and the registration date. Photos, your user name and the computer's name are not sent.</td></tr>
+        <tr><th scope="row">Checking for a new version (up to once a day; can be turned off)</th><td data-label="Sent to">GitHub</td><td data-label="What is sent">No photos or personal information</td></tr>
+        <tr><th scope="row">Opening a map</th><td data-label="Sent to">OpenFreeMap, OpenTopoMap, OpenStreetMap, Geospatial Information Authority of Japan, Apple (satellite view on a Mac)</td><td data-label="What is sent">The area you are viewing</td></tr>
+        <tr><th scope="row">Searching for a place name</th><td data-label="Sent to">Photon (komoot), Geospatial Information Authority of Japan, OpenStreetMap (when an AI tool searches)</td><td data-label="What is sent">The words you typed</td></tr>
+        <tr><th scope="row">Viewing from your phone</th><td data-label="Sent to">Your own Tailscale connection</td><td data-label="What is sent">Smaller copies of photos and their details; original files only if you allow it</td></tr>
+        <tr><th scope="row">Connecting an AI tool</th><td data-label="Sent to">That AI service</td><td data-label="What is sent">The photos and information the AI tool reads</td></tr>
+        </tbody>
+      </table>
+      <p class="note">Every connection reveals your IP address to the service. Photo analysis, face detection and AI noise reduction run on your own computer.</p>
     </div>
   </div>
 </section>
@@ -175,7 +201,7 @@
   <div class="wrap">
     <div class="sec-head">
       <h2>Price and purchase</h2>
-      <p>MediaBridge is a one-time purchase. The seller is Polar, our payment provider.</p>
+      <p>MediaBridge is a one-time purchase. It is sold by Polar, our reseller (merchant of record).</p>
     </div>
     <div class="sec-body price-grid">
       <div>
@@ -185,8 +211,8 @@
       <ul class="plain">
         <li>One key can be registered on up to 2 computers.</li>
         <li>There is no free trial. Conditions for returns and refunds are in the <a href="#terms">Terms of Sale</a> below.</li>
-        <li>A warning appears when you open the app. Please read <a href="#before">Before you buy</a> first.</li>
-        <li>We plan to provide bug fixes and small improvements at no extra charge. How major upgrades will be handled has not been decided. We plan to add color profiles and similar items as separately sold options.</li>
+        <li>A warning appears when you first open the app and again after each update. Please read <a href="#before">Before you buy</a> first.</li>
+        <li>We plan to provide bug fixes and small improvements at no extra charge. Pricing for major new versions has not been decided. Color profiles and similar items added later are planned as separately sold options.</li>
       </ul>
     </div>
     <h3 class="sub-title">From purchase to first use</h3>
@@ -200,6 +226,8 @@
     <table class="spec">
         <tr><th>Seller</th><td>Polar Software, Inc., 3500 South DuPont Highway, Dover, DE 19901, USA. Polar sells on our behalf and is the party to your purchase contract.</td></tr>
         <tr><th>Price</th><td>US$200 (one-time purchase). For purchases from Japan, the price shown includes consumption tax. For purchases from other countries, tax may be included in the price or added to it, depending on your country or region. You can check the amount to pay on Polar's checkout page before you confirm the payment.</td></tr>
+        <tr><th>System requirements</th><td>Windows 11 (64-bit), or a Mac with Apple silicon and macOS 26 or later. See <a href="#requirements">Requirements</a> for details.</td></tr>
+        <tr><th>Terms of use</th><td>The buyer may use it on up to 2 computers, including for work. The app needs to connect to the internet at least once every 14 days to check the key. You may not copy, redistribute or lend it. The software is provided as is; please keep your original photos in another place as well. Except in cases of willful misconduct or gross negligence by the author, liability for damages is limited to the amount you paid.</td></tr>
         <tr><th>Returns and refunds</th><td>Because of the nature of the product, we do not, as a rule, accept returns or give refunds after purchase. We will give a refund if there is a problem we cannot solve, such as the app not opening on a supported system or the key not registering, or if you were charged twice.</td></tr>
     </table>
     <p class="note">The legal notice under Japan's Act on Specified Commercial Transactions is on the Japanese page: <a href="../#terms" lang="ja" hreflang="ja">販売条件</a></p>
@@ -217,10 +245,10 @@
         <tr><th>Trial and refunds</th><td>There is no free trial. Because of the nature of the product, we do not, as a rule, accept returns or give refunds after purchase. We will give a refund if there is a problem we cannot solve, such as the app not opening on a supported system or the key not registering, or if you were charged twice.</td></tr>
         <tr><th>Opening on a Mac</th><td>Close the warning with “Done”, then go to System Settings &gt; Privacy &amp; Security and press “Open Anyway” at the very bottom.</td></tr>
         <tr><th>Opening on Windows</th><td>On the blue “Windows protected your PC” screen, press “More info”, then “Run anyway”.</td></tr>
-        <tr><th>Smart App Control</th><td>If Smart App Control in Windows 11 is on, you must turn it off to use the app.</td></tr>
+        <tr><th>Smart App Control</th><td>If Smart App Control in Windows 11 is on, you must turn it off to use the app. Turning it off also stops it from blocking other unsigned apps. If you turn it back on, MediaBridge will not open.</td></tr>
         <tr><th>After an update</th><td>After you install a new version, the same warning appears again. On a Mac, you are also asked again for permission to use your photo folders.</td></tr>
       </table>
-      <p class="note">Step-by-step instructions are in the “<span lang="ja">インストール手順</span>” (Installation Guide, in Japanese) file at the download location.</p>
+      <p class="note">Step-by-step instructions are in the “Installation Guide” file at the download location.</p>
     </div>
   </div>
 </section>
@@ -229,7 +257,7 @@
   <div class="wrap">
     <div class="sec-head">
       <h2>Download</h2>
-      <p>Download the installer and the Installation Guide (<span lang="ja">インストール手順</span>) from the location below. Updates are released as they become ready. When a new version is released, a notice appears in the app, and you can download it from the same location.</p>
+      <p>Download the installer and the “Installation Guide” file from the location below. Updates are released as they become ready. When a new version is released, a notice appears in the app, and you can download it from the same location.</p>
     </div>
     <div class="sec-body">
       <p><span class="todo">【ダウンロード先（日本語のページと同じリンク）】</span></p>
@@ -247,15 +275,15 @@
     <div class="sec-body">
       <details>
         <summary>What should I do when I get a new computer?</summary>
-        <p>Open the customer page (<a href="https://polar.sh/mediabridge/portal">https://polar.sh/mediabridge/portal</a>) and enter the email address you used for the purchase. Enter the verification code you receive to see your key and purchase records. Remove your old computer there, then register the key on the new one. You don't need to remove it before uninstalling.</p>
+        <p>Open the customer page (<a href="https://polar.sh/mediabridge/portal">https://polar.sh/mediabridge/portal</a>) and enter the email address you used for the purchase. Enter the verification code you receive to see your key and purchase records. Remove your old computer there, then register the key on the new one. You don't need to remove it before uninstalling. Reinstalling the operating system also counts as a new computer.</p>
       </details>
       <details>
         <summary>What happens if I can't connect to the internet for a while?</summary>
-        <p>Once registered, the app keeps working for 14 days without a connection. After 14 days, connect and press Check Again.</p>
+        <p>Once registered, the app works without a connection for 14 days after the last successful check. After that, the photo list and Develop won't open until the key is checked. Connect to the internet and press Check Key Again.</p>
       </details>
       <details>
         <summary>While the key can't be checked, will my photos or records disappear?</summary>
-        <p>No. Your photos, index, settings and develop records all stay as they are.</p>
+        <p>No. Your photos, the way you organized them, your settings and your develop edits all stay as they are.</p>
       </details>
       <details>
         <summary>What happens to my key if I get a refund?</summary>
@@ -282,7 +310,7 @@
 <footer class="foot">
   <div class="wrap">
     <p>© 2026 MediaBridge Project. All rights reserved.</p>
-    <p>Lightroom is a trademark of Adobe Inc., Google Photos of Google LLC, and Claude of Anthropic PBC. MediaBridge is not affiliated with these companies.</p>
+    <p>Adobe and Lightroom are either registered trademarks or trademarks of Adobe in the United States and/or other countries. Microsoft and Windows are trademarks of Microsoft; Apple, Mac and macOS of Apple Inc.; Google Photos and Google Maps of Google LLC; NVIDIA of NVIDIA Corporation; Claude of Anthropic PBC; and Tailscale of Tailscale Inc. MediaBridge is not affiliated with, endorsed by or sponsored by these companies.</p>
   </div>
 </footer>
 

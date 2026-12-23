@@ -7,6 +7,11 @@ if grep -n '【\|#buy-link-todo' $PAGES; then
   echo "埋めていない欄があります" >&2
   exit 1
 fi
+# 公開の前に測り直す値（動作確認済みの環境、ダウンロードの大きさ）。入れ替えたら class="recheck" の囲みを外す
+if grep -no 'class="recheck">[^<]*' $PAGES; then
+  echo "測り直して入れ替える値があります" >&2
+  exit 1
+fi
 # 入れ方の txt が「商品のページに書いてある問い合わせ先」を指すので、この言葉を確かめる
 grep -q '問い合わせ先' index.html || { echo "「問い合わせ先」がありません" >&2; exit 1; }
 # アドレスは各ページで 1 か所だけに書き、2 つのページで同じにする
