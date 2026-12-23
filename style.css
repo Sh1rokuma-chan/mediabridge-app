@@ -1,4 +1,5 @@
-/* 配色はアプリの画面から取る: 地は現像の画面の黒、線はライブラリのパネル、赤はライブラリの選択色。
+/* 配色: 地は現像の画面の黒、線はライブラリのパネル。青と白はアイコンから取る。
+   アイコンの左上の枠の角を、見出しの線と購入の欄に使う。
    組み方: 12 列。左に見出し、右に画面と説明。箱や影は使わず、細い線で区切る。 */
 @font-face {
   font-family: "Archivo";
@@ -16,8 +17,10 @@
   --line: #2f2d2a;
   --ink: #f1eee9;
   --muted: #a8a39b;
-  --accent: #c8102e;
-  --accent-hi: #e0203f;
+  --accent: #2c689c;
+  --accent-hi: #367bb6;
+  --tile: linear-gradient(153deg, #2c689c, #1a3d60 80%);
+  --bear: #fffcf4;
   --font: "Archivo", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Noto Sans CJK JP", "Yu Gothic UI", "Meiryo", system-ui, sans-serif;
   --wrap: 1200px;
   --gutter: 32px;
@@ -49,7 +52,7 @@ img { max-width: 100%; height: auto; display: block; }
 /* 上の帯 */
 .top { position: sticky; top: 0; z-index: 10; background: rgba(14, 13, 12, 0.94); border-bottom: 1px solid var(--line); }
 .top-row { display: flex; align-items: center; gap: 32px; height: 60px; }
-.brand { font-weight: 700; font-stretch: 112%; font-size: 17px; letter-spacing: 0.02em; text-decoration: none; }
+.brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; font-stretch: 112%; font-size: 17px; letter-spacing: 0.02em; text-decoration: none; }
 .nav { display: flex; gap: 24px; margin-left: auto; white-space: nowrap; }
 .nav a { color: var(--muted); font-size: 13.5px; text-decoration: none; }
 .nav a:hover { color: var(--ink); }
@@ -90,7 +93,10 @@ html[lang="en"] .facts div { grid-template-columns: 7.5em 1fr; }
 
 section { padding: 112px 0 0; }
 section:last-of-type { padding-bottom: 112px; }
-.sec-head { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); column-gap: var(--gutter); align-items: baseline; padding-top: 28px; border-top: 1px solid var(--ink); }
+.sec-head { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); column-gap: var(--gutter); align-items: baseline; position: relative; padding-top: 48px; border-top: 1px solid var(--line); }
+/* アイコンの枠の角 */
+.sec-head::before, .offer::before { content: ""; position: absolute; box-sizing: border-box; border: solid var(--bear); border-width: 5px 0 0 5px; }
+.sec-head::before { top: -1px; left: 0; width: 24px; height: 24px; }
 .sec-head h2 { font-size: 30px; line-height: 1.35; }
 html[lang="en"] .sec-head h2 { font-stretch: 105%; letter-spacing: -0.01em; }
 .sec-head p { font-size: 17px; color: #d6d2cb; max-width: 38em; }
@@ -115,10 +121,17 @@ html[lang="en"] .sec-head h2 { font-stretch: 105%; letter-spacing: -0.01em; }
 .sent thead th { padding: 12px 0; color: var(--muted); font-size: 13px; font-weight: 400; }
 
 /* 価格 */
-.price-grid { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); column-gap: var(--gutter); align-items: start; }
+/* 購入の欄はアイコンの台と同じ絵: 左上に枠の角、右下に見切れる熊 */
+.offer { position: relative; overflow: hidden; height: 400px; border-radius: 6px; background: var(--tile); }
+.offer::before { top: 40px; left: 40px; width: 68px; height: 68px; border-width: 19px 0 0 19px; }
+.offer-text { position: absolute; left: 40px; bottom: 40px; }
+.offer .bear { position: absolute; right: 0; bottom: 0; height: 88%; width: auto; max-width: none; }
+.offer .btn { background: var(--bear); color: #132234; }
+.offer .btn:hover { background: #fff; }
+.offer + .plain { margin-top: 40px; }
 .price { font-size: 68px; font-weight: 800; font-stretch: 112%; line-height: 1; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
-.price small { display: block; margin-top: 14px; font-size: 14px; font-weight: 400; font-stretch: 100%; letter-spacing: 0; color: var(--muted); }
-.price-grid .btn { margin-top: 28px; }
+.price small { display: block; margin-top: 14px; font-size: 14px; font-weight: 400; font-stretch: 100%; letter-spacing: 0; color: #d5e2ea; }
+.offer .btn { margin-top: 28px; }
 .plain { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
 .plain li { padding: 14px 0; border-bottom: 1px solid var(--line); color: #d6d2cb; font-size: 15.5px; }
 .steps { margin: 0; padding: 0; list-style: none; counter-reset: step; border-top: 1px solid var(--line); }
@@ -143,7 +156,7 @@ details p { padding: 0 0 22px; color: #d6d2cb; font-size: 15.5px; max-width: 46e
   :root { --gutter: 20px; }
   .nav a:not([hreflang]) { display: none; }
   .hero { padding-top: 56px; }
-  .hero-grid, .sec-head, .feature, .price-grid { grid-template-columns: minmax(0, 1fr); row-gap: 24px; }
+  .hero-grid, .sec-head, .feature { grid-template-columns: minmax(0, 1fr); row-gap: 24px; }
   .hero .screen { margin-top: 48px; }
   section { padding-top: 80px; }
   .sec-head h2 { font-size: 26px; }
@@ -162,3 +175,12 @@ details p { padding: 0 0 22px; color: #d6d2cb; font-size: 15.5px; max-width: 46e
 /* 現像のパネルを 2 枚並べる */
 .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 360px)); gap: var(--gutter); }
 .steps li span { min-width: 0; }
+
+@media (max-width: 900px) { .offer .bear { height: 64%; } }
+@media (max-width: 760px) {
+  /* 縦に長い欄にして、文と熊が重ならないようにする */
+  .offer { height: 500px; }
+  .offer::before { top: 24px; left: 24px; width: 48px; height: 48px; border-width: 13px 0 0 13px; }
+  .offer-text { top: 92px; bottom: auto; left: 24px; }
+  .offer .bear { height: 46%; }
+}
