@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MediaBridge｜写真の管理と RAW 現像のアプリ</title>
-<meta name="description" content="MediaBridge は、写真の管理と RAW 現像がひとつでできる、Windows・Mac 向けのアプリです。買い切り型で、ライセンスキー 1 つにつき 2 台まで使えます。">
+<title>Pashiro｜写真の管理と RAW 現像のアプリ</title>
+<meta name="description" content="Pashiro は、写真の管理と RAW 現像がひとつでできる、Windows・Mac 向けのアプリです。買い切り型で、ライセンスキー 1 つにつき 2 台まで使えます。">
 <meta name="theme-color" content="#0e0d0c">
 <link rel="alternate" hreflang="ja" href="https://sh1rokuma-chan.github.io/mediabridge-app/">
 <link rel="alternate" hreflang="en" href="https://sh1rokuma-chan.github.io/mediabridge-app/en/">
@@ -14,7 +14,7 @@
 
 <header class="top">
   <div class="wrap top-row">
-    <a class="brand" href="#">MediaBridge</a>
+    <a class="brand" href="#">Pashiro</a>
     <nav class="nav">
       <a href="#library">ライブラリ</a>
       <a href="#develop">現像</a>
@@ -35,7 +35,7 @@
     <div class="hero-grid">
       <div>
         <h1>写真の管理と RAW 現像を、ひとつのアプリで行えます。</h1>
-        <p class="lead">MediaBridge は、何年分もの写真を一覧し、目的の写真を探して、そのまま現像へ進めるアプリです。写真の解析は、お使いのコンピューターの中で行います。</p>
+        <p class="lead">Pashiro（パシロ）は、何年分もの写真を一覧し、目的の写真を探して、そのまま現像へ進めるアプリです。写真の解析は、お使いのコンピューターの中で行います。</p>
       </div>
       <div>
         <dl class="facts">
@@ -111,8 +111,8 @@
         <tr><th>フォルダの移動</th><td>ほかのアプリでフォルダを移動すると、見つからない写真に印が付きます。新しい場所を選ぶと、星やキーワードも元どおりに表示されます。</td></tr>
         <tr><th>Lightroom Classic と Google フォト</th><td>Lightroom Classic のカタログから、キーワード、評価、旗、色ラベル、コレクションを読み取って表示できます。カタログには書き込みません。Lightroom で行った現像の設定は引き継がれません。<br>Google フォトから書き出した写真（Google データ エクスポート）は「Google フォト」の欄に表示されます。この写真には、キーワードを付けられません。</td></tr>
         <tr><th>地図と旅のアルバム</th><td>位置情報のある写真を、地図に表示します。自宅から離れて 2 日以上続けて撮影した写真を、旅のアルバムの候補として見つけます。Google マップのタイムラインから書き出したファイル（.json）を読み込んで、地図に重ねることもできます。</td></tr>
-        <tr><th>スマホからの閲覧</th><td>外出先でも、スマホのブラウザからライブラリを見られます。スマホからは閲覧だけで、変更はできません。利用には、別のアプリ「Tailscale」をコンピューターとスマホの両方に入れる設定が必要です。見ている間は、コンピューターの電源を入れ、MediaBridge を開いておいてください。スマホの画面は日本語です。</td></tr>
-        <tr><th>AI ツールとの連携</th><td>Claude Desktop などの AI ツールと連携すると、文章で頼んで写真を探したり、キーワードや評価を付けたりできます。写真は削除できません。MediaBridge を開いている間だけ使えます。AI ツールが読み取った写真や情報は、その AI サービスに送られます。</td></tr>
+        <tr><th>スマホからの閲覧</th><td>外出先でも、スマホのブラウザからライブラリを見られます。スマホからは閲覧だけで、変更はできません。利用には、別のアプリ「Tailscale」をコンピューターとスマホの両方に入れる設定が必要です。見ている間は、コンピューターの電源を入れ、Pashiro を開いておいてください。スマホの画面は日本語です。</td></tr>
+        <tr><th>AI ツールとの連携</th><td>Claude Desktop などの AI ツールと連携すると、文章で頼んで写真を探したり、キーワードや評価を付けたりできます。写真は削除できません。Pashiro を開いている間だけ使えます。AI ツールが読み取った写真や情報は、その AI サービスに送られます。</td></tr>
     </table>
   </div>
 </section>
@@ -156,10 +156,10 @@
       </table>
       <h3 id="formats" class="sub-title">対応する写真の形式</h3>
       <table class="spec">
-        <tr><th>一覧で見られる形式</th><td>RAW: DNG、ARW、NEF、NRW、CR2、CR3、RAF、RW2、ORF、PEF、SRW、X3F、3FR、GPR<br>画像: JPEG、PNG、TIFF、HEIC、HEIF、WebP<br>動画: MP4、MOV、M4V、AVI、MKV、MTS、M2TS、BRAW、R3D（再生できるのは、お使いの OS が対応する形式だけです）</td></tr>
-        <tr><th>現像を実際の写真で確認した形式</th><td>DNG、ARW、NEF、CR2、3FR、JPEG</td></tr>
-        <tr><th>現像で開ける形式</th><td>NRW、CR3、RAF、RW2、ORF、PEF、SRW（カメラによっては開けないことがあります）</td></tr>
-        <tr><th>現像できない形式</th><td>富士フイルムの X-Trans センサーの RAF、X3F、GPR、HEIC、PNG、TIFF、WebP、2 億画素を超える写真、一部の圧縮方式の DNG</td></tr>
+        <tr><th>一覧で見られる形式</th><td>RAW: DNG、ARW、NEF、NRW、CR2、CR3、RAF、RW2、ORF、PEF、SRW、X3F、3FR<br>画像: JPEG、PNG、TIFF、HEIC、HEIF、WebP<br>動画: MP4、MOV、M4V、AVI、MKV、MTS、M2TS、BRAW、R3D（再生できるのは、お使いの OS が対応する形式だけです）</td></tr>
+        <tr><th>現像できる形式（実際の写真で確認済み）</th><td><span class="recheck">JPEG、DNG、ARW、NEF、NRW、CR2、CR3、RAF（X-Trans 以外）、RW2、ORF、PEF、SRW</span></td></tr>
+        <tr><th>確認した機種の例</th><td><span class="recheck">ソニー α7 IV・α7R V・α9 III・α6700、ニコン Z 6II・Z fc・D850、キヤノン EOS R6・R5 Mark II・5D Mark IV、富士フイルム GFX50S II・X-T100、パナソニック S5・GH6、OM SYSTEM OM-1、ペンタックス K-1 Mark II、サムスン NX500、ライカ M10、リコー GR III、シグマ fp、iPhone 12 Pro、Pixel 7 Pro</span></td></tr>
+        <tr><th>現像できない写真</th><td><span class="recheck">富士フイルムの X-Trans センサーの RAF、ソニーの可逆圧縮 RAW のうち M・S サイズ、ニコンの高効率 RAW、X3F、GPR、HEIC、PNG、TIFF、WebP、2 億画素を超える写真、一部の圧縮方式の DNG。発売から間もない機種と 3FR は、開けないことがあります。</span></td></tr>
       </table>
       <p class="note">お使いのカメラの RAW が開けるかを購入前に知りたいときは、<a href="#contact">問い合わせ先</a>へご連絡ください。</p>
     </div>
@@ -201,7 +201,7 @@
   <div class="wrap">
     <div class="sec-head">
       <h2>価格と購入</h2>
-      <p>MediaBridge は買い切りです。販売は、販売代行の Polar が行います。</p>
+      <p>Pashiro は買い切りです。販売は、販売代行の Polar が行います。</p>
     </div>
     <div class="sec-body price-grid">
       <div>
@@ -241,14 +241,14 @@
   <div class="wrap">
     <div class="sec-head">
       <h2>購入前の確認</h2>
-      <p>MediaBridge には、Apple と Microsoft の有料の証明（コード署名）が付いていません。そのため、開くときに警告が表示されますが、アプリの不具合ではありません。</p>
+      <p>Pashiro には、Apple と Microsoft の有料の証明（コード署名）が付いていません。そのため、開くときに警告が表示されますが、アプリの不具合ではありません。</p>
     </div>
     <div class="sec-body">
       <table class="spec">
         <tr><th>試用と返金</th><td>無料体験版はありません。製品の性質上、購入後の返品・返金は原則としてお受けしていません。対応する環境で開けない、キーを登録できないなどの不具合があり、こちらで解決できない場合と、二重に請求された場合は返金します。</td></tr>
         <tr><th>Mac で開くとき</th><td>警告を「完了」で閉じ、「システム設定」→「プライバシーとセキュリティ」のいちばん下にある「このまま開く」を押します。</td></tr>
         <tr><th>Windows で開くとき</th><td>青い画面「Windows によって PC が保護されました」で「詳細情報」→「実行」を押します。</td></tr>
-        <tr><th>スマート アプリ コントロール</th><td>Windows 11 の「スマート アプリ コントロール」がオンのパソコンでは、オフにしないと使えません。オフにすると、ほかの署名のないアプリも止められなくなります。オンに戻すと、MediaBridge は開けなくなります。</td></tr>
+        <tr><th>スマート アプリ コントロール</th><td>Windows 11 の「スマート アプリ コントロール」がオンのパソコンでは、オフにしないと使えません。オフにすると、ほかの署名のないアプリも止められなくなります。オンに戻すと、Pashiro は開けなくなります。</td></tr>
         <tr><th>アップデートしたあと</th><td>アップデートしたあとにも、同じ警告が表示されます。Mac では、写真のフォルダへのアクセス許可をもう一度求められます。</td></tr>
       </table>
       <p class="note">詳しい手順は、ダウンロード先の「インストール手順」をご覧ください。</p>
@@ -313,7 +313,7 @@
 <footer class="foot">
   <div class="wrap">
     <p>© 2026 MediaBridge Project. All rights reserved.</p>
-    <p>Adobe、Lightroom は、米国およびその他の国における Adobe の登録商標または商標です。Microsoft、Windows は Microsoft、Apple、Mac、macOS は Apple Inc.、Google フォト、Google マップは Google LLC、NVIDIA は NVIDIA Corporation、Claude は Anthropic PBC、Tailscale は Tailscale Inc. の商標または登録商標です。MediaBridge はこれらの会社とは関係がなく、承認や後援も受けていません。</p>
+    <p>Adobe、Lightroom は、米国およびその他の国における Adobe の登録商標または商標です。Microsoft、Windows は Microsoft、Apple、Mac、macOS は Apple Inc.、Google フォト、Google マップは Google LLC、NVIDIA は NVIDIA Corporation、Claude は Anthropic PBC、Tailscale は Tailscale Inc. の商標または登録商標です。そのほかの会社名と製品名は、各社の商標または登録商標です。Pashiro はこれらの会社とは関係がなく、承認や後援も受けていません。</p>
   </div>
 </footer>
 

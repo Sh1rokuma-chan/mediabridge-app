@@ -1,4 +1,4 @@
-# MediaBridge の商品ページ
+# Pashiro の商品ページ
 
 GitHub Pages で公開する静的なページです（ビルドなし）。
 
