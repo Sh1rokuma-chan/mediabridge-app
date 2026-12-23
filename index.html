@@ -3,8 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MediaBridge — 写真の整理と RAW 現像を、ひとつのアプリで</title>
+<title>MediaBridge｜写真の管理と RAW 現像のアプリ</title>
 <meta name="description" content="MediaBridge は、写真の管理と RAW 現像がひとつでできる、Windows・Mac 向けのアプリです。買い切り型で、ライセンスキー 1 つにつき 2 台まで使えます。">
+<meta name="theme-color" content="#0e0d0c">
 <link rel="alternate" hreflang="ja" href="https://sh1rokuma-chan.github.io/mediabridge-app/">
 <link rel="alternate" hreflang="en" href="https://sh1rokuma-chan.github.io/mediabridge-app/en/">
 <link rel="stylesheet" href="style.css">
@@ -15,11 +16,11 @@
   <div class="wrap top-row">
     <a class="brand" href="#">MediaBridge</a>
     <nav class="nav">
-      <a href="#features">できること</a>
+      <a href="#library">ライブラリ</a>
       <a href="#develop">現像</a>
       <a href="#requirements">対応環境</a>
       <a href="#price">価格</a>
-      <a href="#before">購入前に</a>
+      <a href="#before">購入前の確認</a>
       <a href="#download">ダウンロード</a>
       <a href="#faq">よくある質問</a>
       <a href="en/" lang="en" hreflang="en">English</a>
@@ -31,182 +32,279 @@
 
 <section class="hero">
   <div class="wrap">
-    <p class="eyebrow">Windows ・ Mac（Apple シリコン）</p>
-    <h1>写真を探す。<br>そのまま仕上げる。</h1>
-    <p class="lead">MediaBridge は、写真の管理と RAW 現像がひとつでできるアプリです。何年分もの写真をすばやく表示し、見たい写真を探して、そのまま現像できます。写真の解析は、お使いのコンピューターの中で行われます。</p>
-    <div class="cta">
-      <a class="btn" href="https://buy.polar.sh/polar_cl_eQ0sP8HceAknlqT63fydiK1uFTyHDoUnpiDxg1vKiZf">購入する（200 米ドル・買い切り）</a>
-      <a class="btn ghost" href="#before">購入前に知っておくこと</a>
+    <div class="hero-grid">
+      <div>
+        <h1>写真の管理と RAW 現像を、ひとつのアプリで行えます。</h1>
+        <p class="lead">MediaBridge は、何年分もの写真を一覧し、目的の写真を探して、そのまま現像へ進めるアプリです。写真の解析は、お使いのコンピューターの中で行います。</p>
+      </div>
+      <div>
+        <dl class="facts">
+          <div><dt>対応 OS</dt><dd>Windows 11（64 ビット）<br>macOS 26 以降（Apple シリコン）</dd></div>
+          <div><dt>価格</dt><dd>200 米ドル（買い切り）</dd></div>
+          <div><dt>ライセンス</dt><dd>ライセンスキー 1 つにつき、2 台まで登録できます。Windows と Mac を 1 台ずつ使うこともできます。</dd></div>
+          <div><dt>画面の言語</dt><dd>日本語・英語</dd></div>
+        </dl>
+        <p class="hero-buy"><a class="btn" href="https://buy.polar.sh/polar_cl_eQ0sP8HceAknlqT63fydiK1uFTyHDoUnpiDxg1vKiZf">購入する</a><a href="#before">購入前に確認すること</a></p>
+      </div>
     </div>
-    <p class="note">ライセンスキー 1 つにつき、2 台まで登録できます。Windows と Mac を 1 台ずつ使うこともできます。</p>
-    <figure class="shot">
-      <img src="assets/screen-library.webp" width="1400" height="900" alt="ライブラリの画面。左にフォルダ、中央に写真の一覧、右に選んだ写真とキーワードが並んでいる。">
+    <figure class="screen">
+      <picture>
+        <source media="(max-width: 640px)" srcset="assets/ja/library-phone.webp" width="1170" height="1140">
+        <img src="assets/ja/library.webp" width="2800" height="1800" alt="ライブラリの画面。左にフォルダ、中央に写真の一覧、右に選んだ写真とキーワードが並んでいる。">
+      </picture>
       <figcaption>ライブラリの画面です。写真はサンプルです。</figcaption>
     </figure>
   </div>
 </section>
 
-<section id="features" class="band">
+<section id="library">
   <div class="wrap">
-    <h2>ライブラリでできること</h2>
-    <div class="grid">
-      <article class="card">
-        <h3>待たずに見られる</h3>
-        <p>写真が多くても、一覧はなめらかにスクロールします。日付から、見たい年や月へすぐに移動できます。星・旗・色ラベルは、キー 1 つで付けられます。</p>
-      </article>
-      <article class="card">
-        <h3>言葉でも、写っているものでも探せる</h3>
-        <p>ファイル名やキーワードのほか、写っているものからも写真を探せます。</p>
-      </article>
-      <article class="card">
-        <h3>人物で探す</h3>
-        <p>写真に写っている顔が、人物ごとにまとめられます。名前を付けると、その人の写真をまとめて表示できます。名前が自動で付くことはありません。</p>
-      </article>
-      <article class="card">
-        <h3>地図と旅</h3>
-        <p>撮影した場所が地図に表示されます。自宅から離れて撮影した日がまとめられ、旅のアルバムの候補として、すべての期間から見つかります。スマホの位置情報の履歴を読み込んで、地図に重ねて表示することもできます。</p>
-      </article>
-      <article class="card">
-        <h3>まとめて直せる</h3>
-        <p>撮影日時とタイムゾーンのずれ、ファイル名、キーワードの表記ゆれを一度に直せます。実行する前に、変更される内容を一覧で確認できます。</p>
-      </article>
-      <article class="card">
-        <h3>写真と記録を守る</h3>
-        <p>2 つのフォルダを並べて、写真をコピー・移動できます。この画面に削除ボタンはありません。人物の名前やアルバムなど、写真から復元できない情報は、自動でバックアップされます。</p>
-      </article>
-      <article class="card">
-        <h3>フォルダを移動しても見失わない</h3>
-        <p>ほかのアプリでフォルダを移動しても、写真が知らないうちに一覧から消えることはありません。見つからない写真には印が付き、新しい場所を選ぶと、星やキーワードも元どおりに表示されます。</p>
-      </article>
-      <article class="card">
-        <h3>これまでの整理を活かせる</h3>
-        <p>Lightroom Classic のカタログから、キーワードや評価を読み取って表示できます。カタログには書き込みません。Lightroom で行った現像の設定は引き継がれません。Google フォトから書き出した写真を取り込むこともできます。</p>
-      </article>
-      <article class="card">
-        <h3>スマホで見る・AI に頼む</h3>
-        <p>外出先でも、スマホのブラウザからライブラリを見られます。スマホからは閲覧だけで、変更はできません。利用には事前の設定が必要です。Claude Desktop などの AI ツールと連携すると、文章で頼んで写真を探したり、キーワードや評価を付けたりできます。</p>
-      </article>
+    <div class="sec-head">
+      <h2>ライブラリ</h2>
+      <p>ライブラリは、何年分もの写真を一覧し、キーワードや撮影の情報から探すための画面です。</p>
     </div>
+    <div class="sec-body">
+      <div class="feature">
+        <div class="text">
+          <h3>写真の一覧を、年や月でたどれます。</h3>
+          <p>一覧の右端にある年月の目盛りから、見たい時期へ移動できます（撮影日順に並べているとき）。</p>
+          <p>星は 0〜5、旗は P・X・U のキーで付けられます。色ラベルは Ctrl（Mac は ⌘）と 6〜9 のキーで付けられます。</p>
+        </div>
+        <figure class="screen">
+          <picture>
+            <source media="(max-width: 640px)" srcset="assets/ja/grid-phone.webp" width="1050" height="780">
+            <img src="assets/ja/grid.webp" width="2000" height="1286" loading="lazy" alt="写真の一覧を、画面いっぱいに表示している。">
+          </picture>
+        </figure>
+      </div>
+      <div class="feature">
+        <div class="text">
+          <h3>キーワードや撮影の情報で絞り込めます。</h3>
+          <p>ファイル名、キーワード、撮影の情報で絞り込めます。写真の解析を一度行うと、写っているものを言葉で探せます。</p>
+          <p>顔に名前を付けると、似た顔が候補として表示されます。「はい」を選ぶと、その人の写真に加わります。Google フォトから取り込んだ人物の名前は、1 人だけが写り、顔も 1 つだけ見つかった写真に自動で付きます。</p>
+        </div>
+        <figure class="screen">
+          <picture>
+            <source media="(max-width: 640px)" srcset="assets/ja/filter-phone.webp" width="880" height="1000">
+            <img src="assets/ja/filter.webp" width="1600" height="1080" loading="lazy" alt="左の一覧でキーワード「紅葉」を選び、207 枚に絞り込んでいる。">
+          </picture>
+        </figure>
+      </div>
+      <div class="feature">
+        <div class="text">
+          <h3>撮影日時、ファイル名、キーワードを、それぞれまとめて直せます。</h3>
+          <p>選んだ写真の撮影日時とタイムゾーン、ファイル名を、それぞれまとめて直せます。表記のゆれたキーワードは、1 つにまとめられます。</p>
+          <p>実行する前に、日時とファイル名は変更後の内容を、キーワードは対象の枚数を確認できます。変更は写真のファイルに書き込まれ、実行した後に元へ戻す機能はありません。</p>
+        </div>
+        <figure class="screen">
+          <picture>
+            <source media="(max-width: 640px)" srcset="assets/ja/rename-phone.webp" width="1000" height="476">
+            <img src="assets/ja/rename.webp" width="1512" height="1252" loading="lazy" alt="ファイル名を一括で変更する画面。変更前と変更後の名前が、一覧で並んでいる。">
+          </picture>
+        </figure>
+      </div>
+    </div>
+    <h3 class="sub-title">そのほかの機能</h3>
+    <table class="spec">
+        <tr><th>バックアップ</th><td>人物、顔の名前、アルバム、保存した場所など、写真から作り直せないデータを、起動のたびにバックアップします（新しい 8 回分を残します）。外付けドライブや NAS にも控えを置けます。写真そのもののバックアップは、自動では行いません。</td></tr>
+        <tr><th>フォルダ間のコピー・移動</th><td>2 つのフォルダを並べて、写真をコピー・移動できます。同じ名前のファイルは上書きせず、番号を付けて保存します。移動では、コピーを確認してから元のファイルをゴミ箱へ移します。「差分をまとめて送る」では、送り先にある同じ名前の古いファイルを新しい内容に置き換えます。</td></tr>
+        <tr><th>フォルダの移動</th><td>ほかのアプリでフォルダを移動すると、見つからない写真に印が付きます。新しい場所を選ぶと、星やキーワードも元どおりに表示されます。</td></tr>
+        <tr><th>Lightroom Classic と Google フォト</th><td>Lightroom Classic のカタログから、キーワード、評価、旗、色ラベル、コレクションを読み取って表示できます。カタログには書き込みません。Lightroom で行った現像の設定は引き継がれません。<br>Google フォトから書き出した写真（Google データ エクスポート）は「Google フォト」の欄に表示されます。この写真には、キーワードを付けられません。</td></tr>
+        <tr><th>地図と旅のアルバム</th><td>位置情報のある写真を、地図に表示します。自宅から離れて 2 日以上続けて撮影した写真を、旅のアルバムの候補として見つけます。Google マップのタイムラインから書き出したファイル（.json）を読み込んで、地図に重ねることもできます。</td></tr>
+        <tr><th>スマホからの閲覧</th><td>外出先でも、スマホのブラウザからライブラリを見られます。スマホからは閲覧だけで、変更はできません。利用には、別のアプリ「Tailscale」をコンピューターとスマホの両方に入れる設定が必要です。見ている間は、コンピューターの電源を入れ、MediaBridge を開いておいてください。スマホの画面は日本語です。</td></tr>
+        <tr><th>AI ツールとの連携</th><td>Claude Desktop などの AI ツールと連携すると、文章で頼んで写真を探したり、キーワードや評価を付けたりできます。写真は削除できません。MediaBridge を開いている間だけ使えます。AI ツールが読み取った写真や情報は、その AI サービスに送られます。</td></tr>
+    </table>
   </div>
 </section>
 
 <section id="develop">
   <div class="wrap">
-    <h2>現像でできること</h2>
-    <p class="sub">写真を選んで「現像」を押すと、現像の画面（LumenRoom）が別のウィンドウで開きます。現像しても、元の RAW ファイルは変わりません。</p>
-    <figure class="shot first">
-      <img src="assets/screen-develop.webp" width="1440" height="900" loading="lazy" alt="現像の画面。中央に写真、右にヒストグラムと明るさのスライダー、左に操作の履歴が並んでいる。">
-      <figcaption>現像の画面です。写真はサンプルです。</figcaption>
-    </figure>
-    <ul class="list">
-      <li><b>明るさと色</b>：ホワイトバランス、露光量から黒レベルまでの階調、8 色ごとの色相・彩度・輝度、カラーグレーディング、白黒。</li>
-      <li><b>トーンカーブ</b>：曲線をクリックして点を追加できます。写真の上をドラッグして、その部分の明るさに当たる点を動かすこともできます。</li>
-      <li><b>切り抜きと傾き</b>：写真の中の線を基準に、傾きを自動で補正できます。角度は 0.01° 単位で調整できます。</li>
-      <li><b>スコープ</b>：ヒストグラム・波形・RGB パレード・ベクトルスコープ。高さを変えられます。</li>
-      <li><b>プリセットと履歴</b>：プリセット、スナップショット、ヒストリー（途中から消去もできます）。</li>
-      <li><b>光のにじみ</b>：明るい部分のまわりに、フィルムのような光のにじみを加えられます。</li>
-      <li><b>書き出し</b>：複数の写真をまとめて書き出せます。途中で中止したり、書き出せなかった写真だけをやり直したりできます。</li>
-      <li><b>AI ノイズ除去</b>：Windows の GPU 版だけで使えます（NVIDIA のグラフィックボードが必要です）。</li>
-    </ul>
+    <div class="sec-head">
+      <h2>現像</h2>
+      <p>写真を選んで「現像」を押すと、現像の画面が別のウィンドウで開きます。現像の調整で、元の RAW ファイルが変わることはありません。対応する形式は、下の<a href="#formats">表</a>のとおりです。</p>
+    </div>
+    <div class="sec-body">
+      <figure class="screen">
+        <picture>
+          <source media="(max-width: 640px)" srcset="assets/ja/develop-phone.webp" width="1110" height="1140">
+          <img src="assets/ja/develop.webp" width="2880" height="1800" loading="lazy" alt="現像の画面。中央に写真、右にヒストグラムとトーンカーブ、左に操作の履歴が並んでいる。">
+        </picture>
+        <figcaption>現像の画面です。写真はサンプルです。</figcaption>
+      </figure>
+      <div class="feature panels">
+        <div class="text">
+          <h3>明るさと色を、スライダーとトーンカーブで調整します。</h3>
+          <p>調整できる項目は、下の表のとおりです。</p>
+        </div>
+        <div class="pair">
+          <figure class="screen"><img src="assets/ja/develop-basic.webp" width="720" height="1280" loading="lazy" alt="基本補正のパネル。色温度、露光量、コントラスト、ハイライト、シャドウのスライダーが並んでいる。"><figcaption>基本補正</figcaption></figure>
+          <figure class="screen"><img src="assets/ja/develop-curve.webp" width="720" height="1280" loading="lazy" alt="トーンカーブのパネル。点を 2 つ置いた曲線が表示されている。"><figcaption>トーンカーブ</figcaption></figure>
+        </div>
+      </div>
+      <table class="spec">
+        <tr><th>明るさと色</th><td>ホワイトバランス、露光量から黒レベルまでの階調、8 色ごとの色相・彩度・輝度、カラーグレーディング、白黒を調整できます。</td></tr>
+        <tr><th>トーンカーブ</th><td>曲線をクリックして点を追加できます。写真の上をドラッグして、その部分の明るさに当たる点を動かすこともできます。</td></tr>
+        <tr><th>切り抜きと傾き</th><td>写真の中の線を基準に、傾きを自動で補正できます。自動では決められない写真もあります。角度は 0.01° 単位で調整できます。</td></tr>
+        <tr><th>レンズ補正と変形</th><td>ゆがみ、色のにじみ、周辺の暗さと、写真の傾きやゆがみ（ガイド線での補正）を直せます。</td></tr>
+        <tr><th>シャープとノイズ</th><td>シャープ、輝度ノイズ、カラーノイズを調整できます。</td></tr>
+        <tr><th>スコープ</th><td>ヒストグラム、波形、RGB パレード、ベクトルスコープを表示します。スコープの高さは変えられます。</td></tr>
+        <tr><th>プリセットと履歴</th><td>プリセット、スナップショット、ヒストリーを使えます。ヒストリーは、途中から消去することもできます。</td></tr>
+        <tr><th>光のにじみ</th><td>明るい部分のまわりに、フィルムのような光のにじみを加えられます。RAW の写真で使えます。</td></tr>
+        <tr><th>書き出し</th><td>一度に 100 枚まで書き出せます。形式は JPEG、PNG（8 ビット）、TIFF（16 ビット）です。途中で中止したり、書き出せなかった写真だけをやり直したりできます。</td></tr>
+        <tr><th>AI ノイズ除去</th><td>Windows の GPU 版だけに入っています。グラフィックボードを使えないときは CPU で計算し、1 枚に数分かかります。</td></tr>
+        <tr><th>入っていない機能</th><td>マスクなどの部分補正と、ゴミ取り（スポット修正）はありません。</td></tr>
+      </table>
+      <h3 id="formats" class="sub-title">対応する写真の形式</h3>
+      <table class="spec">
+        <tr><th>一覧で見られる形式</th><td>RAW: DNG、ARW、NEF、NRW、CR2、CR3、RAF、RW2、ORF、PEF、SRW、X3F、3FR、GPR<br>画像: JPEG、PNG、TIFF、HEIC、HEIF、WebP<br>動画: MP4、MOV、M4V、AVI、MKV、MTS、M2TS、BRAW、R3D（再生できるのは、お使いの OS が対応する形式だけです）</td></tr>
+        <tr><th>現像を実際の写真で確認した形式</th><td>DNG、ARW、NEF、CR2、3FR、JPEG</td></tr>
+        <tr><th>現像で開ける形式</th><td>NRW、CR3、RAF、RW2、ORF、PEF、SRW（カメラによっては開けないことがあります）</td></tr>
+        <tr><th>現像できない形式</th><td>富士フイルムの X-Trans センサーの RAF、X3F、GPR、HEIC、PNG、TIFF、WebP、2 億画素を超える写真、一部の圧縮方式の DNG</td></tr>
+      </table>
+      <p class="note">お使いのカメラの RAW が開けるかを購入前に知りたいときは、<a href="#contact">問い合わせ先</a>へご連絡ください。</p>
+    </div>
   </div>
 </section>
 
-<section id="requirements" class="band">
+<section id="requirements">
   <div class="wrap">
-    <h2>対応環境</h2>
-    <table class="spec">
-      <tr><th>Windows</th><td>Windows 10 または 11（64 ビット）で動きます。<br>NVIDIA のグラフィックボードがあるパソコンでは「GPU 版」（約 1.3 GB）を、ないパソコンでは「軽量版」（約 1.0 GB）をお使いください。2 つの違いは、AI ノイズ除去の有無だけです。</td></tr>
-      <tr><th>Mac</th><td>Apple シリコン（M1 以降）の Mac で、macOS 26 以降で動きます（約 1.0 GB）。<br>Intel の Mac と、macOS 15 以前の Mac では動きません。</td></tr>
-      <tr><th>動作確認済みの環境</th><td><span class="todo">【動くことを確かめた Windows と Mac の機種・メモリー】</span></td></tr>
-      <tr><th>画面の言語</th><td>日本語と英語です。設定の「表示と速度」にある「言語（Language）」で切り替えられます。Mac のメニュー、トレイ、現像の画面は、次に開いたときに切り替わります。</td></tr>
-      <tr><th>インターネット</th><td>ライセンスキーの登録と、地図の表示に使います。登録したあとも、キーが有効かどうかをインターネットで定期的に確認します。14 日以内に一度つながれば、そのまま使い続けられます。この確認で、写真や写真の情報が送信されることはありません。</td></tr>
-    </table>
+    <div class="sec-head">
+      <h2>対応環境</h2>
+      <p>Windows と、Apple シリコンの Mac で動きます。</p>
+    </div>
+    <div class="sec-body">
+      <table class="spec">
+        <tr><th>Windows</th><td>Windows 11（64 ビット）で動きます。Windows 10 にもインストールできますが、動作は確認していません。<br>GPU 版はダウンロードが約 <span class="recheck">1.4 GB</span>、インストール後が約 <span class="recheck">2.0 GB</span> です。NVIDIA のグラフィックボードがあると、現像の計算に使います。AI ノイズ除去は GPU 版だけに入っています。<br>軽量版はダウンロードが約 <span class="recheck">1.0 GB</span>、インストール後が約 <span class="recheck">1.5 GB</span> です。</td></tr>
+        <tr><th>Mac</th><td>Apple シリコン（M1 以降）の Mac で、macOS 26 以降で動きます。ダウンロードは約 <span class="recheck">1.1 GB</span>、インストール後は約 <span class="recheck">1.5 GB</span> です。<br>Intel の Mac と、macOS 15 以前の Mac では動きません。</td></tr>
+        <tr><th>動作確認済みの環境</th><td><span class="recheck">Windows 11 Pro 26H2、AMD Ryzen 9 9950X3D、メモリー 32 GB、NVIDIA GeForce RTX 5080<br>macOS 27.2.1、MacBook Air（M1）、メモリー 16 GB</span></td></tr>
+        <tr><th>画面の言語</th><td>日本語と英語です。設定の「表示と速度」にある「言語（Language）」で切り替えられます。Mac のメニュー、トレイ、現像の画面は、次に開いたときに切り替わります。</td></tr>
+        <tr><th>インターネット</th><td>ライセンスキーの登録、地図の表示、地名の検索、新しいバージョンの確認に使います。登録したあとも、キーが有効かどうかをインターネットで定期的に確認します。14 日を過ぎると、確認できるまで写真の一覧と現像を開けません。この確認で、写真や写真の情報が送信されることはありません。送信する内容は、下の表のとおりです。</td></tr>
+      </table>
+      <h3 class="sub-title">外へ送るもの</h3>
+      <table class="spec sent">
+        <thead><tr><th scope="col">いつ</th><th scope="col">送り先</th><th scope="col">送るもの</th></tr></thead>
+        <tbody>
+        <tr><th scope="row">キーの登録と確認（1 日 1 回まで）</th><td data-label="送り先">Polar</td><td data-label="送るもの">ライセンスキー、コンピューターを見分ける番号（元の番号に戻せない形にしたもの）、OS の種類と登録日。写真、ユーザー名、コンピューターの名前は送りません。</td></tr>
+        <tr><th scope="row">新しいバージョンの確認（1 日 1 回まで。設定で止められます）</th><td data-label="送り先">GitHub</td><td data-label="送るもの">写真や個人の情報は送りません。</td></tr>
+        <tr><th scope="row">地図を開いたとき</th><td data-label="送り先">OpenFreeMap、OpenTopoMap、OpenStreetMap、国土地理院、Apple（Mac の衛星写真）</td><td data-label="送るもの">見ている場所の範囲</td></tr>
+        <tr><th scope="row">地名を検索したとき</th><td data-label="送り先">Photon（komoot）、国土地理院、OpenStreetMap（AI ツールから探したとき）</td><td data-label="送るもの">入力した言葉</td></tr>
+        <tr><th scope="row">スマホで見るとき</th><td data-label="送り先">お使いの Tailscale の接続</td><td data-label="送るもの">縮小した写真と情報。設定で許可したときだけ、元のファイル</td></tr>
+        <tr><th scope="row">AI ツールをつないだとき</th><td data-label="送り先">その AI サービス</td><td data-label="送るもの">AI ツールが読み取った写真と情報</td></tr>
+        </tbody>
+      </table>
+      <p class="note">どの通信でも、接続先には IP アドレスが伝わります。写真の解析、顔の検出、AI ノイズ除去は、お使いのコンピューターの中で行います。</p>
+    </div>
   </div>
 </section>
 
 <section id="price">
   <div class="wrap">
-    <h2>価格と購入</h2>
-    <div class="price-box">
-      <p class="price">200 米ドル<span class="unit">買い切り</span></p>
-      <ul class="list tight">
-        <li>ライセンスキー 1 つにつき、2 台まで登録できます。</li>
-        <li>販売は、決済代行の Polar が行います。</li>
-        <li>無料体験版はありません。返品・返金の条件は、下の<a href="#terms">販売条件</a>をご確認ください。</li>
-      </ul>
-      <a class="btn" href="https://buy.polar.sh/polar_cl_eQ0sP8HceAknlqT63fydiK1uFTyHDoUnpiDxg1vKiZf">購入する</a>
+    <div class="sec-head">
+      <h2>価格と購入</h2>
+      <p>MediaBridge は買い切りです。販売は、販売代行の Polar が行います。</p>
     </div>
-    <h3 class="steps-title">購入から使い始めるまで</h3>
+    <div class="sec-body price-grid">
+      <div>
+        <p class="price">US$200<small>200 米ドル・買い切り</small></p>
+        <a class="btn" href="https://buy.polar.sh/polar_cl_eQ0sP8HceAknlqT63fydiK1uFTyHDoUnpiDxg1vKiZf">購入する</a>
+      </div>
+      <ul class="plain">
+        <li>ライセンスキー 1 つにつき、2 台まで登録できます。</li>
+        <li>無料体験版はありません。返品・返金の条件は、下の<a href="#terms">販売条件</a>をご確認ください。</li>
+        <li>初めて開くときと、アップデートした後に開くときに、警告が表示されます。購入の前に、<a href="#before">購入前の確認</a>をお読みください。</li>
+        <li>不具合の修正と小さな改良のアップデートは、追加料金なしで提供する予定です。大きなバージョンアップの料金は、まだ決まっていません。今後追加するカラープロファイルなどは、別売りのオプションとして販売する予定です。</li>
+      </ul>
+    </div>
+    <h3 class="sub-title">購入から使い始めるまで</h3>
     <ol class="steps">
-      <li>「購入する」を押し、Polar の支払い画面で購入します。</li>
-      <li>購入後の画面に、ライセンスキーが表示されます。購入確認メールの「Access purchase」からも確認できます。</li>
-      <li><a href="#download">ダウンロード</a>の欄から、お使いのコンピューターに合ったインストーラーを 1 つダウンロードします。</li>
-      <li>初めて起動すると、「ライセンスキー」の画面が表示されます。キーを貼り付けて「登録する」を押します。</li>
+      <li><span>「購入する」を押し、Polar の支払い画面で購入します。</span></li>
+      <li><span>購入後の画面に、ライセンスキーが表示されます。購入確認メールの「Access purchase」からも確認できます。</span></li>
+      <li><span><a href="#download">ダウンロード</a>の欄から、お使いのコンピューターに合ったインストーラーを 1 つダウンロードします。</span></li>
+      <li><span>初めて起動すると、「ライセンスキー」の画面が表示されます。キーを貼り付けて「登録する」を押します。</span></li>
     </ol>
-    <h3 id="terms" class="steps-title">販売条件</h3>
+    <h3 id="terms" class="sub-title">販売条件</h3>
     <table class="spec">
-      <tr><th>販売事業者</th><td>Polar Software, Inc. です（販売代行で、購入の契約の相手です）。所在地は 3500 South DuPont Highway, Dover, DE 19901, USA です。</td></tr>
-      <tr><th>事業者の名称・連絡先</th><td>MediaBridge Project です。連絡は、このページの<a href="#contact">問い合わせ先</a>で受け付けます。省略した事項については、請求により遅滞なく開示いたします。</td></tr>
-      <tr><th>販売価格</th><td>200 米ドル（買い切り）です。販売価格は、消費税を含む価格で表示されています。日本国外から購入する場合は、国や地域によって税が加算されることがあります。支払額は、支払いを確定する前に Polar の支払い画面で確認できます。</td></tr>
-      <tr><th>支払方法</th><td>クレジットカードなど、Polar の支払い画面に表示される方法で支払えます。通貨は米ドルのみです。</td></tr>
-      <tr><th>支払時期</th><td>購入手続きを確定した時点で、支払いが確定します。</td></tr>
-      <tr><th>商品の引渡し時期</th><td>支払い後すぐに、購入後の画面にライセンスキーが表示されます。購入確認メールの「Access purchase」からも確認できます。インストーラーは「ダウンロード」の欄からダウンロードできます。</td></tr>
-      <tr><th>返品と返金</th><td>製品の性質上、購入後の返品・返金は原則としてお受けしていません。対応する環境で開けない、キーを登録できないなどの不具合があり、こちらで解決できない場合と、二重に請求された場合は返金します。</td></tr>
+        <tr><th>販売事業者</th><td>Polar Software, Inc. です（販売代行で、購入の契約の相手です）。所在地は 3500 South DuPont Highway, Dover, DE 19901, USA です。</td></tr>
+        <tr><th>事業者の名称・連絡先</th><td>MediaBridge Project です。連絡は、このページの<a href="#contact">問い合わせ先</a>で受け付けます。省略した事項については、請求により遅滞なく開示いたします。</td></tr>
+        <tr><th>販売価格</th><td>200 米ドル（買い切り）です。販売価格は、消費税を含む価格で表示されています。日本国外から購入する場合は、国や地域によって税が加算されることがあります。支払額は、支払いを確定する前に Polar の支払い画面で確認できます。</td></tr>
+        <tr><th>支払方法</th><td>クレジットカードなど、Polar の支払い画面に表示される方法で支払えます。通貨は米ドルのみです。</td></tr>
+        <tr><th>支払時期</th><td>購入手続きを確定した時点で、支払いが確定します。</td></tr>
+        <tr><th>商品の引渡し時期</th><td>支払い後すぐに、購入後の画面にライセンスキーが表示されます。購入確認メールの「Access purchase」からも確認できます。インストーラーは「ダウンロード」の欄からダウンロードできます。</td></tr>
+        <tr><th>動作環境</th><td>Windows 11（64 ビット）、または Apple シリコンの Mac と macOS 26 以降です。くわしくは「<a href="#requirements">対応環境</a>」をご覧ください。</td></tr>
+        <tr><th>利用条件</th><td>購入した方が、2 台までのコンピューターで使えます。仕事にも使えます。キーの確認のため、14 日に 1 回以上インターネットにつなぐ必要があります。複製、再配布、貸与はできません。ソフトウェアは現状のまま提供します。使う前に、写真の原本を別の場所にも保管してください。作者に故意または重大な過失がある場合を除き、損害への責任は支払額を上限とします。</td></tr>
+        <tr><th>返品と返金</th><td>製品の性質上、購入後の返品・返金は原則としてお受けしていません。対応する環境で開けない、キーを登録できないなどの不具合があり、こちらで解決できない場合と、二重に請求された場合は返金します。</td></tr>
     </table>
   </div>
 </section>
 
-<section id="before" class="band">
+<section id="before">
   <div class="wrap">
-    <h2>購入前に知っておくこと</h2>
-    <p class="sub">MediaBridge には、Apple と Microsoft の有料の証明（コード署名）が付いていません。そのため、開くときに警告が表示されますが、アプリの不具合ではありません。</p>
-    <ul class="list">
-      <li><b>試用と返金</b>：無料体験版はありません。製品の性質上、購入後の返品・返金は原則としてお受けしていません。対応する環境で開けない、キーを登録できないなどの不具合があり、こちらで解決できない場合と、二重に請求された場合は返金します。</li>
-      <li><b>Mac</b>：警告を「完了」で閉じ、「システム設定」→「プライバシーとセキュリティ」のいちばん下にある「このまま開く」を押します。</li>
-      <li><b>Windows</b>：青い画面「Windows によって PC が保護されました」で「詳細情報」→「実行」を押します。</li>
-      <li><b>Windows 11 の「スマート アプリ コントロール」</b>がオンのパソコンでは、オフにしないと使えません。</li>
-      <li><b>アップデートしたあと</b>にも、同じ警告が表示されます。Mac では、写真のフォルダへのアクセス許可をもう一度求められます。</li>
-    </ul>
-    <p class="sub after">詳しい手順は、ダウンロード先の「インストール手順」をご覧ください。</p>
+    <div class="sec-head">
+      <h2>購入前の確認</h2>
+      <p>MediaBridge には、Apple と Microsoft の有料の証明（コード署名）が付いていません。そのため、開くときに警告が表示されますが、アプリの不具合ではありません。</p>
+    </div>
+    <div class="sec-body">
+      <table class="spec">
+        <tr><th>試用と返金</th><td>無料体験版はありません。製品の性質上、購入後の返品・返金は原則としてお受けしていません。対応する環境で開けない、キーを登録できないなどの不具合があり、こちらで解決できない場合と、二重に請求された場合は返金します。</td></tr>
+        <tr><th>Mac で開くとき</th><td>警告を「完了」で閉じ、「システム設定」→「プライバシーとセキュリティ」のいちばん下にある「このまま開く」を押します。</td></tr>
+        <tr><th>Windows で開くとき</th><td>青い画面「Windows によって PC が保護されました」で「詳細情報」→「実行」を押します。</td></tr>
+        <tr><th>スマート アプリ コントロール</th><td>Windows 11 の「スマート アプリ コントロール」がオンのパソコンでは、オフにしないと使えません。オフにすると、ほかの署名のないアプリも止められなくなります。オンに戻すと、MediaBridge は開けなくなります。</td></tr>
+        <tr><th>アップデートしたあと</th><td>アップデートしたあとにも、同じ警告が表示されます。Mac では、写真のフォルダへのアクセス許可をもう一度求められます。</td></tr>
+      </table>
+      <p class="note">詳しい手順は、ダウンロード先の「インストール手順」をご覧ください。</p>
+    </div>
   </div>
 </section>
 
 <section id="download">
   <div class="wrap">
-    <h2>ダウンロード</h2>
-    <p class="sub">インストーラーと「インストール手順」は、次の場所からダウンロードできます。新しいバージョンも、同じ場所で公開します。</p>
-    <p><span class="todo">【ダウンロード先】</span></p>
-    <p class="sub after">アプリを使うには、ライセンスキーの登録が必要です。</p>
+    <div class="sec-head">
+      <h2>ダウンロード</h2>
+      <p>インストーラーと「インストール手順」は、次の場所からダウンロードできます。アップデートは随時公開します。新しいバージョンを公開すると、アプリの画面にお知らせが表示され、同じ場所からダウンロードできます。</p>
+    </div>
+    <div class="sec-body">
+      <p><span class="todo">【ダウンロード先】</span></p>
+      <p class="note">アプリを使うには、ライセンスキーの登録が必要です。</p>
+    </div>
   </div>
 </section>
 
-<section id="faq" class="band">
+<section id="faq">
   <div class="wrap">
-    <h2>よくある質問</h2>
-    <details>
-      <summary>コンピューターを買い替えたときは？</summary>
-      <p>購入者ページ（<a href="https://polar.sh/mediabridge/portal">https://polar.sh/mediabridge/portal</a>）を開き、購入時のメールアドレスを入力します。届いた確認コードを入力すると、ライセンスキーと購入履歴を確認できます。そこで古いコンピューターの登録を解除してから、新しいコンピューターでキーを登録してください。アンインストールの前に登録を解除する必要はありません。</p>
-    </details>
-    <details>
-      <summary>しばらくインターネットにつながらないときは？</summary>
-      <p>登録後は、インターネットにつながっていなくても 14 日間使えます。14 日を過ぎた場合は、インターネットにつないで「もう一度確かめる」を押してください。</p>
-    </details>
-    <details>
-      <summary>キーを確認できない間に、写真やデータが消えることはありますか？</summary>
-      <p>ありません。写真、整理した内容、設定、現像の内容は、そのまま残ります。</p>
-    </details>
-    <details>
-      <summary>返金を受けると、キーはどうなりますか？</summary>
-      <p>返金されたキーは使えなくなります。返金の条件は、<a href="#terms">販売条件</a>をご確認ください。</p>
-    </details>
+    <div class="sec-head">
+      <h2>よくある質問</h2>
+      <p>ライセンスキーについての質問をまとめました。</p>
+    </div>
+    <div class="sec-body">
+      <details>
+        <summary>コンピューターを買い替えたときは、どうすればよいですか？</summary>
+        <p>購入者ページ（<a href="https://polar.sh/mediabridge/portal">https://polar.sh/mediabridge/portal</a>）を開き、購入時のメールアドレスを入力します。届いた確認コードを入力すると、ライセンスキーと購入履歴を確認できます。そこで古いコンピューターの登録を解除してから、新しいコンピューターでキーを登録してください。アンインストールの前に登録を解除する必要はありません。OS を入れ直したときも、新しいコンピューターとして数えます。</p>
+      </details>
+      <details>
+        <summary>しばらくインターネットにつながらないときは、どうなりますか？</summary>
+        <p>登録後は、最後に確認できた日から 14 日間、インターネットにつながっていなくても使えます。14 日を過ぎると、確認できるまで写真の一覧と現像を開けません。インターネットにつないで「キーを確認し直す」を押してください。</p>
+      </details>
+      <details>
+        <summary>キーを確認できない間に、写真やデータが消えることはありますか？</summary>
+        <p>ありません。写真、整理した内容、設定、現像の内容は、そのまま残ります。</p>
+      </details>
+      <details>
+        <summary>返金を受けると、キーはどうなりますか？</summary>
+        <p>返金されたキーは使えなくなります。返金の条件は、<a href="#terms">販売条件</a>をご確認ください。</p>
+      </details>
+    </div>
   </div>
 </section>
 
 <section id="contact">
   <div class="wrap">
-    <h2>問い合わせ先</h2>
-    <p>購入、ライセンスキー、使い方についてのお問い合わせは、次のメールアドレスまでお送りください。</p>
-    <p class="mail"><a href="mailto:s1ro-chan-muse-4690@muse.ai">s1ro-chan-muse-4690@muse.ai</a></p>
+    <div class="sec-head">
+      <h2>問い合わせ先</h2>
+      <p>購入、ライセンスキー、使い方についてのお問い合わせと、機能のご要望は、次のメールアドレスで受け付けています。いただいたご要望は、今後の開発の参考にします。</p>
+    </div>
+    <div class="sec-body">
+      <p class="mail"><a href="mailto:s1ro-chan-muse-4690@muse.ai">s1ro-chan-muse-4690@muse.ai</a></p>
+    </div>
   </div>
 </section>
 
@@ -215,7 +313,7 @@
 <footer class="foot">
   <div class="wrap">
     <p>© 2026 MediaBridge Project. All rights reserved.</p>
-    <p>Lightroom は Adobe Inc.、Google フォトは Google LLC、Claude は Anthropic PBC の商標です。MediaBridge はこれらの会社とは関係ありません。</p>
+    <p>Adobe、Lightroom は、米国およびその他の国における Adobe の登録商標または商標です。Microsoft、Windows は Microsoft、Apple、Mac、macOS は Apple Inc.、Google フォト、Google マップは Google LLC、NVIDIA は NVIDIA Corporation、Claude は Anthropic PBC、Tailscale は Tailscale Inc. の商標または登録商標です。MediaBridge はこれらの会社とは関係がなく、承認や後援も受けていません。</p>
   </div>
 </footer>
 
