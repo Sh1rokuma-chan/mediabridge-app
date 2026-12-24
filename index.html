@@ -92,7 +92,7 @@
       <div class="feature">
         <div class="text">
           <h3>キーワードや撮影の情報で絞り込めます。</h3>
-          <p>ファイル名、キーワード、撮影の情報で絞り込めます。写真の解析を一度行うと、写っているものを言葉で探せます。</p>
+          <p>ファイル名、キーワード、人物の名前、地名で検索できます。撮影の情報で絞り込むこともできます。写真の解析を一度行うと、写っているものを言葉で探せます。</p>
           <p>顔に名前を付けると、似た顔が候補として表示されます。「はい」を選ぶと、その人の写真に加わります。Google フォトから取り込んだ人物の名前は、1 人だけが写り、顔も 1 つだけ見つかった写真に自動で付きます。</p>
         </div>
         <figure class="screen">
@@ -111,7 +111,7 @@
         <figure class="screen">
           <picture>
             <source media="(max-width: 640px)" srcset="assets/ja/rename-phone.webp" width="1000" height="476">
-            <img src="assets/ja/rename.webp" width="1512" height="1252" loading="lazy" alt="ファイル名を一括で変更する画面。変更前と変更後の名前が、一覧で並んでいる。">
+            <img src="assets/ja/rename.webp" width="1512" height="1310" loading="lazy" alt="ファイル名を一括で変更する画面。変更前と変更後の名前が、一覧で並んでいる。">
           </picture>
         </figure>
       </div>
@@ -169,9 +169,9 @@
       <h3 id="formats" class="sub-title">対応する写真の形式</h3>
       <table class="spec">
         <tr><th>一覧で見られる形式</th><td>RAW: DNG、ARW、NEF、NRW、CR2、CR3、RAF、RW2、ORF、PEF、SRW、X3F、3FR<br>画像: JPEG、PNG、TIFF、HEIC、HEIF、WebP<br>動画: MP4、MOV、M4V、AVI、MKV、MTS、M2TS、BRAW、R3D（再生できるのは、お使いの OS が対応する形式だけです）</td></tr>
-        <tr><th>現像できる形式（実際の写真で確認済み）</th><td><span class="recheck">JPEG、DNG、ARW、NEF、NRW、CR2、CR3、RAF（X-Trans 以外）、RW2、ORF、PEF、SRW</span></td></tr>
-        <tr><th>確認した機種の例</th><td><span class="recheck">ソニー α7 IV・α7R V・α9 III・α6700、ニコン Z 6II・Z fc・D850、キヤノン EOS R6・R5 Mark II・5D Mark IV、富士フイルム GFX50S II・X-T100、パナソニック S5・GH6、OM SYSTEM OM-1、ペンタックス K-1 Mark II、サムスン NX500、ライカ M10、リコー GR III、シグマ fp、iPhone 12 Pro、Pixel 7 Pro</span></td></tr>
-        <tr><th>現像できない写真</th><td><span class="recheck">富士フイルムの X-Trans センサーの RAF、ソニーの可逆圧縮 RAW のうち M・S サイズ、ニコンの高効率 RAW と、RAW サイズ S・M の NEF、X3F、GPR、HEIC、PNG、TIFF、WebP、2 億画素を超える写真、一部の圧縮方式の DNG。発売から間もない機種と 3FR は、開けないことがあります。</span></td></tr>
+        <tr><th>現像できる形式（実際の写真で確認済み）</th><td>JPEG、DNG、ARW、NEF、NRW、CR2、CR3、RAF（X-Trans 以外）、RW2、ORF、PEF、SRW</td></tr>
+        <tr><th>確認した機種の例</th><td>ソニー α7 IV・α7R V・α9 III・α6700、ニコン Z 6II・Z fc・D850、キヤノン EOS R6・R5 Mark II・5D Mark IV、富士フイルム GFX50S II・X-T100、パナソニック S5・GH6、OM SYSTEM OM-1、ペンタックス K-1 Mark II、サムスン NX500、ライカ M10、リコー GR III、シグマ fp、iPhone 12 Pro、Pixel 7 Pro</td></tr>
+        <tr><th>現像できない写真</th><td>富士フイルムの X-Trans センサーの RAF、ソニーの可逆圧縮 RAW のうち M・S サイズ、ニコンの高効率 RAW と、RAW サイズ S・M の NEF、X3F、GPR、HEIC、PNG、TIFF、WebP、2 億画素を超える写真、一部の圧縮方式の DNG。発売から間もない機種と 3FR は、開けないことがあります。</td></tr>
       </table>
       <p class="note">お使いのカメラの RAW が開けるかを購入前に知りたいときは、<a href="#contact">問い合わせ先</a>へご連絡ください。</p>
     </div>
@@ -198,7 +198,7 @@
         <tbody>
         <tr><th scope="row">キーの登録と確認（1 日 1 回まで）</th><td data-label="送り先">Polar</td><td data-label="送るもの">ライセンスキー、コンピューターを見分ける番号（元の番号に戻せない形にしたもの）、OS の種類と登録日。写真、ユーザー名、コンピューターの名前は送りません。</td></tr>
         <tr><th scope="row">新しいバージョンの確認（1 日 1 回まで。設定で止められます）</th><td data-label="送り先">GitHub</td><td data-label="送るもの">写真や個人の情報は送りません。</td></tr>
-        <tr><th scope="row">地図を開いたとき</th><td data-label="送り先"><span class="recheck">OpenFreeMap、OpenTopoMap、OpenStreetMap、国土地理院、国土交通省 PLATEAU、AWS と Element 84（Sentinel-2 の公開データ）、Apple（Mac の衛星写真）</span></td><td data-label="送るもの">見ている場所の範囲</td></tr>
+        <tr><th scope="row">地図を開いたとき</th><td data-label="送り先">OpenFreeMap、OpenTopoMap、OpenStreetMap、国土地理院、国土交通省 PLATEAU、AWS と Element 84（Sentinel-2 の公開データ）、Apple（Mac の衛星写真）</td><td data-label="送るもの">見ている場所の範囲</td></tr>
         <tr><th scope="row">地名を検索したとき</th><td data-label="送り先">Photon（komoot）、国土地理院、OpenStreetMap（AI ツールから探したとき）</td><td data-label="送るもの">入力した言葉</td></tr>
         <tr><th scope="row">スマホで見るとき</th><td data-label="送り先">お使いの Tailscale の接続</td><td data-label="送るもの">縮小した写真と情報。設定で許可したときだけ、元のファイル</td></tr>
         <tr><th scope="row">AI ツールをつないだとき</th><td data-label="送り先">その AI サービス</td><td data-label="送るもの">AI ツールが読み取った写真と情報</td></tr>
@@ -293,7 +293,7 @@
     <div class="sec-body">
       <details>
         <summary>コンピューターを買い替えたときは、どうすればよいですか？</summary>
-        <p><span class="recheck">古いコンピューターで、設定の「ライセンス」にある「登録を解除…」を押します。そのあと、新しいコンピューターで同じキーを登録します。写真、整理した内容、現像の設定は消えません。故障などで古いコンピューターを開けないときは、購入者ページ（<a href="https://polar.sh/pashiro/portal">https://polar.sh/pashiro/portal</a>）を開き、購入時のメールアドレスを入力します。届いた確認コードを入力すると、ライセンスキーと購入履歴を確認でき、そのコンピューターの登録を外せます。同じコンピューターへ入れ直すだけなら、登録を外す必要はありません。OS を入れ直したときは、新しいコンピューターとして数えます。</span></p>
+        <p>古いコンピューターで、設定の「ライセンス」にある「登録を解除…」を押します。そのあと、新しいコンピューターで同じキーを登録します。写真、整理した内容、現像の設定は消えません。故障などで古いコンピューターを開けないときは、購入者ページ（<a href="https://polar.sh/pashiro/portal">https://polar.sh/pashiro/portal</a>）を開き、購入時のメールアドレスを入力します。届いた確認コードを入力すると、ライセンスキーと購入履歴を確認でき、そのコンピューターの登録を外せます。同じコンピューターへ入れ直すだけなら、登録を外す必要はありません。OS を入れ直したときは、新しいコンピューターとして数えます。</p>
       </details>
       <details>
         <summary>しばらくインターネットにつながらないときは、どうなりますか？</summary>
