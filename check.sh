@@ -3,6 +3,15 @@
 # 埋めていない欄（【…】と仮の購入リンク）が残っていたら止める。
 cd "$(dirname "$0")"
 PAGES="index.html en/index.html"
+# 公開するファイルには、作った道具の記録（C2PA）と作業のコメントを入れない
+if grep -rlaE 'caBX|c2pa|contentauth|Claude provided|xmlns:xmpMM|<metadata' . --exclude-dir=.git --exclude=check.sh; then
+  echo "来歴の記録が残っているファイルがあります" >&2
+  exit 1
+fi
+if grep -nE '<!--|/\*' $PAGES style.css; then
+  echo "コメントが残っています" >&2
+  exit 1
+fi
 if grep -n '【\|#buy-link-todo' $PAGES; then
   echo "埋めていない欄があります" >&2
   exit 1

@@ -3,18 +3,30 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MediaBridge｜写真の管理と RAW 現像のアプリ</title>
-<meta name="description" content="MediaBridge は、写真の管理と RAW 現像がひとつでできる、Windows・Mac 向けのアプリです。買い切り型で、ライセンスキー 1 つにつき 2 台まで使えます。">
+<title>Pashiro｜写真の管理と RAW 現像のアプリ</title>
+<meta name="description" content="Pashiro は、写真の管理と RAW 現像がひとつでできる、Windows・Mac 向けのアプリです。買い切り型で、ライセンスキー 1 つにつき 2 台まで使えます。">
 <meta name="theme-color" content="#0e0d0c">
-<link rel="alternate" hreflang="ja" href="https://sh1rokuma-chan.github.io/mediabridge-app/">
-<link rel="alternate" hreflang="en" href="https://sh1rokuma-chan.github.io/mediabridge-app/en/">
+<link rel="alternate" hreflang="ja" href="https://sh1rokuma-chan.github.io/pashiro/">
+<link rel="alternate" hreflang="en" href="https://sh1rokuma-chan.github.io/pashiro/en/">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pashiro">
+<meta property="og:title" content="Pashiro｜写真の管理と RAW 現像のアプリ">
+<meta property="og:description" content="Pashiro は、写真の管理と RAW 現像がひとつでできる、Windows・Mac 向けのアプリです。買い切り型で、ライセンスキー 1 つにつき 2 台まで使えます。">
+<meta property="og:url" content="https://sh1rokuma-chan.github.io/pashiro/">
+<meta property="og:image" content="https://sh1rokuma-chan.github.io/pashiro/assets/brand/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header class="top">
   <div class="wrap top-row">
-    <a class="brand" href="#">MediaBridge</a>
+    <a class="brand" href="#"><img src="favicon.svg" width="30" height="30" alt=""><img class="wordmark" src="assets/brand/wordmark.svg" width="96" height="21" alt="Pashiro"></a>
     <nav class="nav">
       <a href="#library">ライブラリ</a>
       <a href="#develop">現像</a>
@@ -35,7 +47,7 @@
     <div class="hero-grid">
       <div>
         <h1>写真の管理と RAW 現像を、ひとつのアプリで行えます。</h1>
-        <p class="lead">MediaBridge は、何年分もの写真を一覧し、目的の写真を探して、そのまま現像へ進めるアプリです。写真の解析は、お使いのコンピューターの中で行います。</p>
+        <p class="lead">Pashiro（パシロ）は、何年分もの写真を一覧し、目的の写真を探して、そのまま現像へ進めるアプリです。写真の解析は、お使いのコンピューターの中で行います。</p>
       </div>
       <div>
         <dl class="facts">
@@ -80,7 +92,7 @@
       <div class="feature">
         <div class="text">
           <h3>キーワードや撮影の情報で絞り込めます。</h3>
-          <p>ファイル名、キーワード、撮影の情報で絞り込めます。写真の解析を一度行うと、写っているものを言葉で探せます。</p>
+          <p>ファイル名、キーワード、人物の名前、地名で検索できます。撮影の情報で絞り込むこともできます。写真の解析を一度行うと、写っているものを言葉で探せます。</p>
           <p>顔に名前を付けると、似た顔が候補として表示されます。「はい」を選ぶと、その人の写真に加わります。Google フォトから取り込んだ人物の名前は、1 人だけが写り、顔も 1 つだけ見つかった写真に自動で付きます。</p>
         </div>
         <figure class="screen">
@@ -99,7 +111,7 @@
         <figure class="screen">
           <picture>
             <source media="(max-width: 640px)" srcset="assets/ja/rename-phone.webp" width="1000" height="476">
-            <img src="assets/ja/rename.webp" width="1512" height="1252" loading="lazy" alt="ファイル名を一括で変更する画面。変更前と変更後の名前が、一覧で並んでいる。">
+            <img src="assets/ja/rename.webp" width="1512" height="1310" loading="lazy" alt="ファイル名を一括で変更する画面。変更前と変更後の名前が、一覧で並んでいる。">
           </picture>
         </figure>
       </div>
@@ -107,12 +119,12 @@
     <h3 class="sub-title">そのほかの機能</h3>
     <table class="spec">
         <tr><th>バックアップ</th><td>人物、顔の名前、アルバム、保存した場所など、写真から作り直せないデータを、起動のたびにバックアップします（新しい 8 回分を残します）。外付けドライブや NAS にも控えを置けます。写真そのもののバックアップは、自動では行いません。</td></tr>
-        <tr><th>フォルダ間のコピー・移動</th><td>2 つのフォルダを並べて、写真をコピー・移動できます。同じ名前のファイルは上書きせず、番号を付けて保存します。移動では、コピーを確認してから元のファイルをゴミ箱へ移します。「差分をまとめて送る」では、送り先にある同じ名前の古いファイルを新しい内容に置き換えます。</td></tr>
+        <tr><th>フォルダ間のコピー・移動</th><td>2 つのフォルダを並べて、写真をコピー・移動できます。同じ名前のファイルは上書きせず、番号を付けて保存します。移動では、コピーを確認してから元のファイルをゴミ箱へ移します。ゴミ箱を使えない場所（Windows での SD カードや USB メモリ、NAS など）からは移動できないため、コピーを使ってください。「差分をまとめて送る」では、送り先にある同じ名前の古いファイルを新しい内容に置き換えます。</td></tr>
         <tr><th>フォルダの移動</th><td>ほかのアプリでフォルダを移動すると、見つからない写真に印が付きます。新しい場所を選ぶと、星やキーワードも元どおりに表示されます。</td></tr>
         <tr><th>Lightroom Classic と Google フォト</th><td>Lightroom Classic のカタログから、キーワード、評価、旗、色ラベル、コレクションを読み取って表示できます。カタログには書き込みません。Lightroom で行った現像の設定は引き継がれません。<br>Google フォトから書き出した写真（Google データ エクスポート）は「Google フォト」の欄に表示されます。この写真には、キーワードを付けられません。</td></tr>
         <tr><th>地図と旅のアルバム</th><td>位置情報のある写真を、地図に表示します。自宅から離れて 2 日以上続けて撮影した写真を、旅のアルバムの候補として見つけます。Google マップのタイムラインから書き出したファイル（.json）を読み込んで、地図に重ねることもできます。</td></tr>
-        <tr><th>スマホからの閲覧</th><td>外出先でも、スマホのブラウザからライブラリを見られます。スマホからは閲覧だけで、変更はできません。利用には、別のアプリ「Tailscale」をコンピューターとスマホの両方に入れる設定が必要です。見ている間は、コンピューターの電源を入れ、MediaBridge を開いておいてください。スマホの画面は日本語です。</td></tr>
-        <tr><th>AI ツールとの連携</th><td>Claude Desktop などの AI ツールと連携すると、文章で頼んで写真を探したり、キーワードや評価を付けたりできます。写真は削除できません。MediaBridge を開いている間だけ使えます。AI ツールが読み取った写真や情報は、その AI サービスに送られます。</td></tr>
+        <tr><th>スマホからの閲覧</th><td>外出先でも、スマホのブラウザからライブラリを見られます。スマホからは閲覧だけで、変更はできません。利用には、別のアプリ「Tailscale」をコンピューターとスマホの両方に入れる設定が必要です。見ている間は、コンピューターの電源を入れ、Pashiro を開いておいてください。スマホの画面は日本語です。</td></tr>
+        <tr><th>AI ツールとの連携</th><td>Claude Desktop などの AI ツールと連携すると、文章で頼んで写真を探したり、キーワードや評価を付けたりできます。写真は削除できません。Pashiro を開いている間だけ使えます。AI ツールが読み取った写真や情報は、その AI サービスに送られます。</td></tr>
     </table>
   </div>
 </section>
@@ -156,10 +168,10 @@
       </table>
       <h3 id="formats" class="sub-title">対応する写真の形式</h3>
       <table class="spec">
-        <tr><th>一覧で見られる形式</th><td>RAW: DNG、ARW、NEF、NRW、CR2、CR3、RAF、RW2、ORF、PEF、SRW、X3F、3FR、GPR<br>画像: JPEG、PNG、TIFF、HEIC、HEIF、WebP<br>動画: MP4、MOV、M4V、AVI、MKV、MTS、M2TS、BRAW、R3D（再生できるのは、お使いの OS が対応する形式だけです）</td></tr>
-        <tr><th>現像を実際の写真で確認した形式</th><td>DNG、ARW、NEF、CR2、3FR、JPEG</td></tr>
-        <tr><th>現像で開ける形式</th><td>NRW、CR3、RAF、RW2、ORF、PEF、SRW（カメラによっては開けないことがあります）</td></tr>
-        <tr><th>現像できない形式</th><td>富士フイルムの X-Trans センサーの RAF、X3F、GPR、HEIC、PNG、TIFF、WebP、2 億画素を超える写真、一部の圧縮方式の DNG</td></tr>
+        <tr><th>一覧で見られる形式</th><td>RAW: DNG、ARW、NEF、NRW、CR2、CR3、RAF、RW2、ORF、PEF、SRW、X3F、3FR<br>画像: JPEG、PNG、TIFF、HEIC、HEIF、WebP<br>動画: MP4、MOV、M4V、AVI、MKV、MTS、M2TS、BRAW、R3D（再生できるのは、お使いの OS が対応する形式だけです）</td></tr>
+        <tr><th>現像できる形式（実際の写真で確認済み）</th><td>JPEG、DNG、ARW、NEF、NRW、CR2、CR3、RAF（X-Trans 以外）、RW2、ORF、PEF、SRW</td></tr>
+        <tr><th>確認した機種の例</th><td>ソニー α7 IV・α7R V・α9 III・α6700、ニコン Z 6II・Z fc・D850、キヤノン EOS R6・R5 Mark II・5D Mark IV、富士フイルム GFX50S II・X-T100、パナソニック S5・GH6、OM SYSTEM OM-1、ペンタックス K-1 Mark II、サムスン NX500、ライカ M10、リコー GR III、シグマ fp、iPhone 12 Pro、Pixel 7 Pro</td></tr>
+        <tr><th>現像できない写真</th><td>富士フイルムの X-Trans センサーの RAF、ソニーの可逆圧縮 RAW のうち M・S サイズ、ニコンの高効率 RAW と、RAW サイズ S・M の NEF、X3F、GPR、HEIC、PNG、TIFF、WebP、2 億画素を超える写真、一部の圧縮方式の DNG。発売から間もない機種と 3FR は、開けないことがあります。</td></tr>
       </table>
       <p class="note">お使いのカメラの RAW が開けるかを購入前に知りたいときは、<a href="#contact">問い合わせ先</a>へご連絡ください。</p>
     </div>
@@ -174,9 +186,9 @@
     </div>
     <div class="sec-body">
       <table class="spec">
-        <tr><th>Windows</th><td>Windows 11（64 ビット）で動きます。Windows 10 にもインストールできますが、動作は確認していません。<br>GPU 版はダウンロードが約 <span class="recheck">1.4 GB</span>、インストール後が約 <span class="recheck">2.0 GB</span> です。NVIDIA のグラフィックボードがあると、現像の計算に使います。AI ノイズ除去は GPU 版だけに入っています。<br>軽量版はダウンロードが約 <span class="recheck">1.0 GB</span>、インストール後が約 <span class="recheck">1.5 GB</span> です。</td></tr>
-        <tr><th>Mac</th><td>Apple シリコン（M1 以降）の Mac で、macOS 26 以降で動きます。ダウンロードは約 <span class="recheck">1.1 GB</span>、インストール後は約 <span class="recheck">1.5 GB</span> です。<br>Intel の Mac と、macOS 15 以前の Mac では動きません。</td></tr>
-        <tr><th>動作確認済みの環境</th><td><span class="recheck">Windows 11 Pro 26H2、AMD Ryzen 9 9950X3D、メモリー 32 GB、NVIDIA GeForce RTX 5080<br>macOS 27.2.1、MacBook Air（M1）、メモリー 16 GB</span></td></tr>
+        <tr><th>Windows</th><td>Windows 11（64 ビット）で動きます。Windows 10 にもインストールできますが、動作は確認していません。<br>GPU 版はダウンロードが約 1.4 GB、インストール後が約 2.0 GB です。NVIDIA のグラフィックボードがあると、現像の計算に使います。AI ノイズ除去は GPU 版だけに入っています。<br>軽量版はダウンロードが約 1.0 GB、インストール後が約 1.5 GB です。</td></tr>
+        <tr><th>Mac</th><td>Apple シリコン（M1 以降）の Mac で、macOS 26 以降で動きます。ダウンロードは約 1.1 GB、インストール後は約 1.4 GB です。<br>Intel の Mac と、macOS 15 以前の Mac では動きません。</td></tr>
+        <tr><th>動作確認済みの環境</th><td>Windows 11 Pro 26H2、AMD Ryzen 9 9950X3D、メモリー 32 GB、NVIDIA GeForce RTX 5080<br>macOS 27.2.1、MacBook Air（M1）、メモリー 16 GB</td></tr>
         <tr><th>画面の言語</th><td>日本語と英語です。設定の「表示と速度」にある「言語（Language）」で切り替えられます。Mac のメニュー、トレイ、現像の画面は、次に開いたときに切り替わります。</td></tr>
         <tr><th>インターネット</th><td>ライセンスキーの登録、地図の表示、地名の検索、新しいバージョンの確認に使います。登録したあとも、キーが有効かどうかをインターネットで定期的に確認します。14 日を過ぎると、確認できるまで写真の一覧と現像を開けません。この確認で、写真や写真の情報が送信されることはありません。送信する内容は、下の表のとおりです。</td></tr>
       </table>
@@ -186,7 +198,7 @@
         <tbody>
         <tr><th scope="row">キーの登録と確認（1 日 1 回まで）</th><td data-label="送り先">Polar</td><td data-label="送るもの">ライセンスキー、コンピューターを見分ける番号（元の番号に戻せない形にしたもの）、OS の種類と登録日。写真、ユーザー名、コンピューターの名前は送りません。</td></tr>
         <tr><th scope="row">新しいバージョンの確認（1 日 1 回まで。設定で止められます）</th><td data-label="送り先">GitHub</td><td data-label="送るもの">写真や個人の情報は送りません。</td></tr>
-        <tr><th scope="row">地図を開いたとき</th><td data-label="送り先">OpenFreeMap、OpenTopoMap、OpenStreetMap、国土地理院、Apple（Mac の衛星写真）</td><td data-label="送るもの">見ている場所の範囲</td></tr>
+        <tr><th scope="row">地図を開いたとき</th><td data-label="送り先">OpenFreeMap、OpenTopoMap、OpenStreetMap、国土地理院、国土交通省 PLATEAU、AWS と Element 84（Sentinel-2 の公開データ）、Apple（Mac の衛星写真）</td><td data-label="送るもの">見ている場所の範囲</td></tr>
         <tr><th scope="row">地名を検索したとき</th><td data-label="送り先">Photon（komoot）、国土地理院、OpenStreetMap（AI ツールから探したとき）</td><td data-label="送るもの">入力した言葉</td></tr>
         <tr><th scope="row">スマホで見るとき</th><td data-label="送り先">お使いの Tailscale の接続</td><td data-label="送るもの">縮小した写真と情報。設定で許可したときだけ、元のファイル</td></tr>
         <tr><th scope="row">AI ツールをつないだとき</th><td data-label="送り先">その AI サービス</td><td data-label="送るもの">AI ツールが読み取った写真と情報</td></tr>
@@ -201,12 +213,15 @@
   <div class="wrap">
     <div class="sec-head">
       <h2>価格と購入</h2>
-      <p>MediaBridge は買い切りです。販売は、販売代行の Polar が行います。</p>
+      <p>Pashiro は買い切りです。販売は、販売代行の Polar が行います。</p>
     </div>
-    <div class="sec-body price-grid">
-      <div>
-        <p class="price">US$200<small>200 米ドル・買い切り</small></p>
-        <a class="btn" href="https://buy.polar.sh/polar_cl_eQ0sP8HceAknlqT63fydiK1uFTyHDoUnpiDxg1vKiZf">購入する</a>
+    <div class="sec-body">
+      <div class="offer">
+        <div class="offer-text">
+          <p class="price">US$200<small>200 米ドル・買い切り</small></p>
+          <a class="btn" href="https://buy.polar.sh/polar_cl_eQ0sP8HceAknlqT63fydiK1uFTyHDoUnpiDxg1vKiZf">購入する</a>
+        </div>
+        <img class="bear" src="assets/brand/bear.svg" width="940" height="684" alt="">
       </div>
       <ul class="plain">
         <li>ライセンスキー 1 つにつき、2 台まで登録できます。</li>
@@ -225,7 +240,7 @@
     <h3 id="terms" class="sub-title">販売条件</h3>
     <table class="spec">
         <tr><th>販売事業者</th><td>Polar Software, Inc. です（販売代行で、購入の契約の相手です）。所在地は 3500 South DuPont Highway, Dover, DE 19901, USA です。</td></tr>
-        <tr><th>事業者の名称・連絡先</th><td>MediaBridge Project です。連絡は、このページの<a href="#contact">問い合わせ先</a>で受け付けます。省略した事項については、請求により遅滞なく開示いたします。</td></tr>
+        <tr><th>事業者の名称・連絡先</th><td>Pashiro Project です。連絡は、このページの<a href="#contact">問い合わせ先</a>で受け付けます。省略した事項については、請求により遅滞なく開示いたします。</td></tr>
         <tr><th>販売価格</th><td>200 米ドル（買い切り）です。販売価格は、消費税を含む価格で表示されています。日本国外から購入する場合は、国や地域によって税が加算されることがあります。支払額は、支払いを確定する前に Polar の支払い画面で確認できます。</td></tr>
         <tr><th>支払方法</th><td>クレジットカードなど、Polar の支払い画面に表示される方法で支払えます。通貨は米ドルのみです。</td></tr>
         <tr><th>支払時期</th><td>購入手続きを確定した時点で、支払いが確定します。</td></tr>
@@ -241,14 +256,14 @@
   <div class="wrap">
     <div class="sec-head">
       <h2>購入前の確認</h2>
-      <p>MediaBridge には、Apple と Microsoft の有料の証明（コード署名）が付いていません。そのため、開くときに警告が表示されますが、アプリの不具合ではありません。</p>
+      <p>Pashiro には、Apple と Microsoft の有料の証明（コード署名）が付いていません。そのため、開くときに警告が表示されますが、アプリの不具合ではありません。</p>
     </div>
     <div class="sec-body">
       <table class="spec">
         <tr><th>試用と返金</th><td>無料体験版はありません。製品の性質上、購入後の返品・返金は原則としてお受けしていません。対応する環境で開けない、キーを登録できないなどの不具合があり、こちらで解決できない場合と、二重に請求された場合は返金します。</td></tr>
         <tr><th>Mac で開くとき</th><td>警告を「完了」で閉じ、「システム設定」→「プライバシーとセキュリティ」のいちばん下にある「このまま開く」を押します。</td></tr>
         <tr><th>Windows で開くとき</th><td>青い画面「Windows によって PC が保護されました」で「詳細情報」→「実行」を押します。</td></tr>
-        <tr><th>スマート アプリ コントロール</th><td>Windows 11 の「スマート アプリ コントロール」がオンのパソコンでは、オフにしないと使えません。オフにすると、ほかの署名のないアプリも止められなくなります。オンに戻すと、MediaBridge は開けなくなります。</td></tr>
+        <tr><th>スマート アプリ コントロール</th><td>Windows 11 の「スマート アプリ コントロール」がオンのパソコンでは、オフにしないと使えません。オフにすると、ほかの署名のないアプリも止められなくなります。オンに戻すと、Pashiro は開けなくなります。</td></tr>
         <tr><th>アップデートしたあと</th><td>アップデートしたあとにも、同じ警告が表示されます。Mac では、写真のフォルダへのアクセス許可をもう一度求められます。</td></tr>
       </table>
       <p class="note">詳しい手順は、ダウンロード先の「インストール手順」をご覧ください。</p>
@@ -278,7 +293,7 @@
     <div class="sec-body">
       <details>
         <summary>コンピューターを買い替えたときは、どうすればよいですか？</summary>
-        <p>購入者ページ（<a href="https://polar.sh/mediabridge/portal">https://polar.sh/mediabridge/portal</a>）を開き、購入時のメールアドレスを入力します。届いた確認コードを入力すると、ライセンスキーと購入履歴を確認できます。そこで古いコンピューターの登録を解除してから、新しいコンピューターでキーを登録してください。アンインストールの前に登録を解除する必要はありません。OS を入れ直したときも、新しいコンピューターとして数えます。</p>
+        <p>古いコンピューターで、設定の「ライセンス」にある「登録を解除…」を押します。そのあと、新しいコンピューターで同じキーを登録します。写真、整理した内容、現像の設定は消えません。故障などで古いコンピューターを開けないときは、購入者ページ（<a href="https://polar.sh/pashiro/portal">https://polar.sh/pashiro/portal</a>）を開き、購入時のメールアドレスを入力します。届いた確認コードを入力すると、ライセンスキーと購入履歴を確認でき、そのコンピューターの登録を外せます。同じコンピューターへ入れ直すだけなら、登録を外す必要はありません。OS を入れ直したときは、新しいコンピューターとして数えます。</p>
       </details>
       <details>
         <summary>しばらくインターネットにつながらないときは、どうなりますか？</summary>
@@ -312,8 +327,9 @@
 
 <footer class="foot">
   <div class="wrap">
-    <p>© 2026 MediaBridge Project. All rights reserved.</p>
-    <p>Adobe、Lightroom は、米国およびその他の国における Adobe の登録商標または商標です。Microsoft、Windows は Microsoft、Apple、Mac、macOS は Apple Inc.、Google フォト、Google マップは Google LLC、NVIDIA は NVIDIA Corporation、Claude は Anthropic PBC、Tailscale は Tailscale Inc. の商標または登録商標です。MediaBridge はこれらの会社とは関係がなく、承認や後援も受けていません。</p>
+    <p>© 2026 Pashiro Project. All rights reserved.</p>
+    <p>Adobe、Lightroom は、米国およびその他の国における Adobe の登録商標または商標です。Microsoft、Windows は Microsoft、Apple、Mac、macOS は Apple Inc.、Google フォト、Google マップは Google LLC、NVIDIA は NVIDIA Corporation、Claude は Anthropic PBC、Tailscale は Tailscale Inc. の商標または登録商標です。そのほかの会社名と製品名は、各社の商標または登録商標です。Pashiro はこれらの会社とは関係がなく、承認や後援も受けていません。</p>
+    <img class="foot-mark" src="assets/brand/wordmark-large.svg" width="3445" height="628" alt="">
   </div>
 </footer>
 
